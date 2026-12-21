@@ -1,1330 +1,1383 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dahn Reymart D. Capiong - Portfolio</title>
-    <meta name="description" content="Dahn Reymart D. Capiong — Web Developer & WordPress Specialist based in Negros Oriental, Philippines. Full-stack development, government web content management, and freelance web projects.">
-    <meta name="keywords" content="web developer, WordPress specialist, Negros Oriental, Philippines, freelance, Laravel, PHP developer">
-    <meta name="author" content="Dahn Reymart D. Capiong">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dahn Reymart D. Capiong — Web Developer &amp; WordPress Specialist</title>
+<meta name="description" content="Dahn Reymart D. Capiong — Web Developer, WordPress Specialist and Social Media Manager from Ayungon, Negros Oriental, Philippines. Clean structure, strong usability, code that delivers.">
+<meta name="keywords" content="web developer, WordPress specialist, Negros Oriental, Philippines, freelance, Laravel, PHP developer">
+<meta name="author" content="Dahn Reymart D. Capiong">
+<meta name="theme-color" content="#110E17">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dahn Reymart D. Capiong — Web Developer">
+<meta property="og:description" content="Web Developer &amp; WordPress Specialist. I build and manage websites with clean structure and strong usability.">
+<meta property="og:url" content="https://kawaiiha.github.io/dahn-portfolio/">
+<meta property="og:image" content="https://kawaiiha.github.io/dahn-portfolio/images/web/dahn-thumb.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://kawaiiha.github.io/dahn-portfolio/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Dahn Reymart D. Capiong","jobTitle":"Web Developer","url":"https://kawaiiha.github.io/dahn-portfolio/","image":"https://kawaiiha.github.io/dahn-portfolio/images/web/dahn-thumb.jpg","email":"mailto:dahnreymartc@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Ayungon","addressRegion":"Negros Oriental","addressCountry":"PH"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Negros Oriental State University"},"knowsAbout":["Web development","WordPress","PHP","Laravel","JavaScript","MySQL","Social media management"],"sameAs":["https://www.facebook.com/dahnreymart.dejos","https://www.linkedin.com/in/dahn-reymart-capiong-b7571a317","https://www.instagram.com/dahn_reymart","https://github.com/KaWaiIhA"]}</script>
+<link rel="icon" href="images/web/dahn-thumb.jpg" type="image/jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/web/dahn-thumb.jpg">
+<script>
+/* saved theme (dark by default) before first paint, and a flag so CSS knows JS animations will run */
+(function(){var d=document.documentElement;try{var t=localStorage.getItem('theme');if(t)d.dataset.theme=t;}catch(e){}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('motion');})();
+</script>
+<style>
+/* ============================================================
+   THREE COLORS ONLY:  paper #F3F1EC · ink #110E17 · violet #6B3DF0
+   Every tint below is one of these three at a lower opacity.
+   To re-brand, change --accent.
+   ============================================================ */
+@property --bg{syntax:'<color>';inherits:true;initial-value:#110E17}
+@property --fg{syntax:'<color>';inherits:true;initial-value:#F3F1EC}
+:root{
+  --paper:#F3F1EC; --ink:#110E17; --accent:#6B3DF0;
+  --bg:var(--paper); --fg:var(--ink);
+  --fg-70:color-mix(in srgb,var(--fg) 70%,transparent);
+  --fg-50:color-mix(in srgb,var(--fg) 64%,transparent);
+  --acc-sm:var(--accent);                                  /* small accent text */
+  --fg-15:color-mix(in srgb,var(--fg) 15%,transparent);
+  --fg-08:color-mix(in srgb,var(--fg) 8%,transparent);
+  --display:'Anton',Impact,sans-serif; --serif:'Instrument Serif',Georgia,serif; --sans:'Manrope',system-ui,sans-serif;
+  --gutter:clamp(20px,5vw,72px); --max:1320px;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+[data-theme="dark"]{--bg:var(--ink);--fg:var(--paper)}
+/* small accent text on dark backgrounds uses a lighter tint so it stays readable */
+[data-theme="dark"],html.scene-dark{--acc-sm:color-mix(in srgb,var(--accent) 55%,var(--paper))}
+html.scene-dark:not([data-theme="dark"]){--bg:var(--ink);--fg:var(--paper)}
+html{transition:--bg .9s var(--ease),--fg .9s var(--ease);scroll-padding-top:90px}
+html:not(.motion){scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--sans);background:var(--bg);color:var(--fg);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,select{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:var(--accent);color:var(--paper)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;top:-80px;left:16px;z-index:3000;background:var(--accent);color:var(--paper);padding:.7rem 1.1rem;border-radius:999px;font-weight:700;transition:top .3s}
+.skip:focus{top:16px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 var(--gutter)}
+.acc{color:var(--acc-sm)}
 
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Dahn Reymart D. Capiong — Web Developer">
-    <meta property="og:description" content="Web Developer & WordPress Specialist. I build and manage websites with clean structure and strong usability.">
-    <meta property="og:image" content="images/dahn.jpg">
+/* ---------- type scale ---------- */
+.eyebrow{display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--fg-70)}
+.eyebrow::before{content:'';width:28px;height:1.5px;background:var(--accent)}
+.eyebrow b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.05rem;letter-spacing:0;text-transform:none;color:var(--acc-sm)}
+.h-xl{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:.88;letter-spacing:-.01em;font-size:clamp(3.2rem,9vw,8.5rem)}
+.h-lg{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:.92;font-size:clamp(2.4rem,5.6vw,5rem)}
+.h-lg em,.h-xl em{font-family:var(--serif);font-style:italic;text-transform:none;color:var(--acc-sm);letter-spacing:0}
+.lead{font-size:clamp(1rem,1.25vw,1.15rem);color:var(--fg-70);max-width:52ch}
+.count{font-family:var(--serif);font-style:italic;color:var(--acc-sm);font-size:.45em;vertical-align:top;margin-left:.2em}
 
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Dahn Reymart D. Capiong — Web Developer">
-    <meta name="twitter:description" content="Web Developer & WordPress Specialist. I build and manage websites with clean structure and strong usability.">
-    <meta name="twitter:image" content="images/dahn.jpg">
+/* split-text helpers (filled in by JS) */
+.w-mask{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em;margin-bottom:-.08em}
+.w-in{display:inline-block;will-change:transform}
 
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Dahn Reymart D. Capiong",
-      "jobTitle": "Web Developer",
-      "url": "",
-      "image": "images/dahn.jpg",
-      "email": "dahnreymartc@gmail.com",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Ayungon",
-        "addressRegion": "Negros Oriental",
-        "addressCountry": "PH"
-      },
-      "sameAs": [
-        "https://www.facebook.com/dahnreymart.dejos",
-        "https://www.linkedin.com/in/dahn-reymart-capiong-b7571a317",
-        "https://www.instagram.com/dahn_reymart"
-      ]
-    }
-    </script>
+/* ---------- buttons ---------- */
+.btn{position:relative;display:inline-flex;align-items:center;gap:.7rem;padding:1rem 1.6rem;border-radius:999px;font-weight:700;font-size:.92rem;letter-spacing:.01em;overflow:hidden;isolation:isolate;transition:color .45s var(--ease),border-color .45s var(--ease)}
+.btn svg{width:15px;height:15px;transition:transform .45s var(--ease)}
+.btn:hover svg{transform:translateX(4px) rotate(-45deg)}
+.btn::before{content:'';position:absolute;inset:0;z-index:-1;border-radius:inherit;transform:translateY(101%);transition:transform .55s var(--ease)}
+.btn:hover::before{transform:translateY(0)}
+.btn-solid{background:var(--fg);color:var(--bg)}
+.btn-solid::before{background:var(--accent)}
+.btn-solid:hover{color:var(--paper)}
+.btn-line{border:1.5px solid var(--fg-15);color:var(--fg)}
+.btn-line::before{background:var(--fg)}
+.btn-line:hover{color:var(--bg);border-color:var(--fg)}
+.btn-sm{padding:.65rem 1.15rem;font-size:.82rem}
+.link-u{position:relative;font-weight:700}
+.link-u::after{content:'';position:absolute;left:0;right:0;bottom:-3px;height:1.5px;background:currentColor;transform:scaleX(.25);transform-origin:left;transition:transform .5s var(--ease)}
+.link-u:hover::after{transform:scaleX(1)}
 
-    <link rel="icon" href="images/dahn.jpg" type="image/jpeg">
+/* ---------- loader (built by JS) ---------- */
+.loader{position:fixed;inset:0;z-index:2500;background:var(--accent);color:var(--paper);display:flex;align-items:flex-end;justify-content:space-between;padding:var(--gutter);pointer-events:none}
+.loader-name{font-family:var(--display);text-transform:uppercase;font-size:clamp(2.6rem,9vw,7rem);line-height:.9}
+.loader-num{font-family:var(--serif);font-style:italic;font-size:clamp(2rem,6vw,4.5rem);line-height:1}
 
-    <link rel="stylesheet" href="mobile-responsive.css">
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+/* ---------- cursor ---------- */
+.cursor,.cursor-ring{position:fixed;top:0;left:0;z-index:2400;pointer-events:none;border-radius:50%;opacity:0;transition:opacity .3s}
+.cursor{width:7px;height:7px;margin:-3.5px 0 0 -3.5px;background:var(--accent)}
+.cursor-ring{width:38px;height:38px;margin:-19px 0 0 -19px;border:1.5px solid var(--accent);transition:opacity .3s,width .35s var(--ease),height .35s var(--ease),margin .35s var(--ease),background .35s}
+.cursor-ring.big{width:86px;height:86px;margin:-43px 0 0 -43px;background:color-mix(in srgb,var(--accent) 14%,transparent)}
+.cursor-ring span{position:absolute;inset:0;display:grid;place-items:center;font-size:.68rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--acc-sm);opacity:0;transition:opacity .3s}
+.cursor-ring.big span{opacity:1}
+html.has-cursor .cursor,html.has-cursor .cursor-ring{opacity:1}
 
+/* ---------- header ---------- */
+.progress{position:fixed;top:0;left:0;right:0;height:2px;background:var(--accent);transform-origin:0 50%;transform:scaleX(0);z-index:1600}
+header.top{position:fixed;top:0;left:0;right:0;z-index:1500;transition:transform .6s var(--ease),background .6s}
+header.top.hide{transform:translateY(-100%)}
+header.top.solid{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.top-in{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:74px}
+.logo{font-family:var(--display);font-size:1.7rem;letter-spacing:.02em;line-height:1;display:flex;align-items:baseline}
+.logo i{font-style:normal;color:var(--accent)}
+.nav{display:flex;gap:2rem;list-style:none;font-size:.86rem;font-weight:600}
+.nav a{position:relative;display:inline-block;overflow:hidden;height:1.4em;line-height:1.4em}
+.nav a span{display:block;transition:transform .5s var(--ease)}
+.nav a span+span{position:absolute;top:100%;left:0;color:var(--acc-sm)}
+.nav a:hover span{transform:translateY(-100%)}
+.nav a.active{color:var(--acc-sm)}
+.top-r{display:flex;align-items:center;gap:.6rem}
+.icon-btn{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--fg-15);display:grid;place-items:center;transition:border-color .3s,background .3s,color .3s}
+.icon-btn:hover{border-color:var(--accent);color:var(--acc-sm)}
+.icon-btn svg{width:17px;height:17px}
+.icon-btn .sun{display:none}
+[data-theme="dark"] .icon-btn .sun{display:block}
+[data-theme="dark"] .icon-btn .moon{display:none}
+.menu-btn{display:none}
+.menu-btn span{display:block;width:18px;height:1.5px;background:currentColor;transition:transform .4s var(--ease)}
+.menu-btn span+span{margin-top:5px}
+html.menu-open .menu-btn span:first-child{transform:translateY(3.25px) rotate(45deg)}
+html.menu-open .menu-btn span:last-child{transform:translateY(-3.25px) rotate(-45deg)}
+.menu{position:fixed;inset:0;z-index:1400;background:var(--ink);color:var(--paper);display:flex;flex-direction:column;justify-content:center;padding:var(--gutter);clip-path:circle(0% at calc(100% - 44px) 37px);transition:clip-path .9s var(--ease);visibility:hidden}
+html.menu-open .menu{clip-path:circle(150% at calc(100% - 44px) 37px);visibility:visible}
+.menu a{font-family:var(--display);text-transform:uppercase;font-size:clamp(2.6rem,12vw,4.5rem);line-height:1.05;display:flex;align-items:baseline;gap:.8rem}
+.menu a small{font-family:var(--serif);font-style:italic;font-size:1rem;color:color-mix(in srgb,var(--accent) 55%,var(--paper))}
+.menu a:hover{color:color-mix(in srgb,var(--accent) 55%,var(--paper))}
+.menu .menu-foot{margin-top:2.5rem;font-size:.85rem;color:color-mix(in srgb,var(--paper) 60%,transparent)}
+html.menu-open header.top{background:transparent;backdrop-filter:none;color:var(--paper);transform:none}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;padding:110px 0 40px;display:flex;flex-direction:column;overflow:hidden}
+.hero-meta{display:flex;justify-content:space-between;gap:1rem;font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--fg-70)}
+.pill{display:inline-flex;align-items:center;gap:.5rem;padding:.45rem .9rem;border:1.5px solid var(--fg-15);border-radius:999px;letter-spacing:.08em;white-space:nowrap}
+.pill::before{content:'';width:7px;height:7px;border-radius:50%;background:#2BD576;animation:pulse 2s ease infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,#2BD576 60%,transparent)}100%{box-shadow:0 0 0 10px transparent}}
+.hero-stage{position:relative;flex:1;display:grid;place-items:center;min-height:520px;margin-top:1rem}
+.giant{position:absolute;left:0;right:0;top:50%;margin-top:-.62em;text-align:center;font-family:var(--display);text-transform:uppercase;font-size:clamp(7rem,33vw,32rem);line-height:.8;letter-spacing:-.02em;white-space:nowrap;pointer-events:none;user-select:none}
+/* the name is two copies cut along one diagonal; together they read as a single word */
+.g-half{display:block;background:linear-gradient(180deg,var(--accent) 0%,var(--accent) 38%,color-mix(in srgb,var(--accent) 0%,transparent) 92%);-webkit-background-clip:text;background-clip:text;color:transparent;will-change:transform}
+.g-top{position:relative;clip-path:polygon(0 0,100% 0,100% 12.6%,0 88.6%)}
+.g-bot{position:absolute;inset:0;clip-path:polygon(0 88.4%,100% 12.4%,100% 100%,0 100%)}
+.blade{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;display:none}
+html.motion .blade{display:block}
+.blade line{vector-effect:non-scaling-stroke;stroke-linecap:round}
+.blade .edge{stroke:var(--paper);stroke-width:6}
+.blade .core{stroke:var(--ink);stroke-width:1.5}
+[data-theme="dark"] .blade .edge{stroke:var(--ink)}
+[data-theme="dark"] .blade .core{stroke:var(--paper)}
+.portrait{position:relative;z-index:2;width:min(36vw,440px);aspect-ratio:1}
+.blob{position:absolute;inset:0;border-radius:42% 58% 63% 37% / 41% 44% 56% 59%;overflow:hidden;animation:morph 11s ease-in-out infinite;box-shadow:0 40px 80px -30px color-mix(in srgb,var(--ink) 60%,transparent)}
+.blob img{width:100%;height:100%;object-fit:cover;object-position:center 28%;transform:scale(1.08)}
+.blob-line{position:absolute;inset:-18px;border:1.5px solid var(--accent);border-radius:58% 42% 38% 62% / 53% 61% 39% 47%;animation:morph 14s ease-in-out infinite reverse;z-index:-1}
+.blob-dot{position:absolute;width:18%;aspect-ratio:1;right:-2%;bottom:8%;background:var(--accent);border-radius:50%;animation:morph 7s ease-in-out infinite;z-index:3;display:grid;place-items:center;color:var(--paper);font-family:var(--display);font-size:clamp(.9rem,1.6vw,1.4rem)}
+@keyframes morph{0%,100%{border-radius:42% 58% 63% 37% / 41% 44% 56% 59%}33%{border-radius:63% 37% 44% 56% / 53% 38% 62% 47%}66%{border-radius:36% 64% 52% 48% / 62% 55% 45% 38%}}
+.hero-hello{position:absolute;left:var(--gutter);bottom:7%;z-index:3;max-width:min(360px,32vw)}
+.hello{font-family:var(--serif);font-style:italic;color:var(--acc-sm);font-size:clamp(1.8rem,3vw,2.6rem);line-height:1}
+.hero-name{font-family:var(--sans);font-weight:800;font-size:clamp(1.6rem,2.8vw,2.5rem);line-height:1.05;letter-spacing:-.02em;margin:.2rem 0 .7rem}
+.hero-hello p{font-size:.95rem;color:var(--fg-70)}
+.hero-role{position:absolute;right:var(--gutter);bottom:9%;z-index:3;text-align:right}
+.role-card{display:inline-block;border:1.5px solid var(--fg-15);border-radius:18px;padding:1rem 1.2rem;background:color-mix(in srgb,var(--bg) 70%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);text-align:left;min-width:240px}
+.role-card small{display:block;font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--fg-50)}
+.rotator{position:relative;display:block;height:1.25em;overflow:hidden;font-family:var(--display);text-transform:uppercase;font-size:1.65rem;line-height:1.25}
+.rotator span{position:absolute;left:0;top:0;white-space:nowrap;opacity:0;transform:translateY(105%);transition:transform .8s var(--ease),opacity .5s}
+.rotator span.on{transform:translateY(0);opacity:1}
+.rotator span.out{transform:translateY(-105%);opacity:0}
+.hero-ctas{display:flex;gap:.7rem;margin-top:1.1rem;flex-wrap:wrap}
+.scroll-cue{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:.5rem;font-size:.66rem;font-weight:700;letter-spacing:.25em;text-transform:uppercase;color:var(--fg-50)}
+.scroll-cue i{width:1.5px;height:44px;background:var(--fg-15);position:relative;overflow:hidden}
+.scroll-cue i::after{content:'';position:absolute;left:0;top:-45%;width:100%;height:45%;background:var(--accent);animation:drip 1.8s var(--ease) infinite}
+@keyframes drip{to{top:100%}}
+
+/* ---------- marquee ---------- */
+.marquee{position:relative;z-index:4;background:var(--accent);color:var(--paper);overflow:hidden;transform:rotate(-2deg);margin:3rem -4vw;padding:1.1rem 0;border-block:1.5px solid var(--ink)}
+.marquee-track{display:flex;width:max-content;will-change:transform}
+.marquee-group{display:flex;align-items:center;gap:2.5rem;padding-right:2.5rem;font-family:var(--display);text-transform:uppercase;font-size:clamp(1.6rem,3.6vw,3rem);line-height:1;white-space:nowrap}
+.marquee-group em{font-family:var(--serif);font-style:italic;text-transform:none}
+.star{display:inline-block;width:.6em;height:.6em;background:currentColor;clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
+
+/* ---------- sections ---------- */
+section.sec{position:relative;padding:clamp(5rem,11vw,9.5rem) 0}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:clamp(2.5rem,5vw,4rem)}
+.sec-head .lead{margin-top:1rem}
+
+/* about */
+.statement{font-family:var(--sans);font-weight:700;font-size:clamp(1.9rem,4.4vw,3.9rem);line-height:1.12;letter-spacing:-.03em;max-width:20ch;margin:1.4rem 0 clamp(3rem,7vw,5.5rem)}
+.statement em{font-family:var(--serif);font-weight:400;color:var(--acc-sm);letter-spacing:-.01em}
+html.motion .statement .sw{opacity:.12}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,6vw,6rem);align-items:start}
+.about-photo{position:relative;border-radius:200px 200px 24px 24px;overflow:hidden;aspect-ratio:3/4}
+.about-photo img{width:100%;height:115%;object-fit:cover;object-position:center 25%;filter:grayscale(1) contrast(1.08)}
+.about-photo figcaption{position:absolute;left:1rem;bottom:1rem;background:var(--paper);color:var(--ink);font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;padding:.45rem .8rem;border-radius:999px}
+.about-copy p{color:var(--fg-70);margin-bottom:1.1rem;font-size:1.02rem}
+.about-copy p strong{color:var(--fg)}
+.facts{display:grid;grid-template-columns:1fr 1fr;border-top:1.5px solid var(--fg-15);margin:2rem 0}
+.fact{padding:1.1rem 0;border-bottom:1.5px solid var(--fg-15)}
+.fact:nth-child(odd){padding-right:1rem}
+.fact small{display:block;font-size:.68rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--fg-50);margin-bottom:.25rem}
+.fact b{font-weight:700;font-size:.98rem;overflow-wrap:anywhere}
+.fact b.live{display:flex;align-items:center;gap:.45rem;color:var(--acc-sm)}
+.fact b.live::before{content:'';width:7px;height:7px;border-radius:50%;background:#2BD576;animation:pulse 2s ease infinite}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(3.5rem,7vw,6rem);border-top:1.5px solid var(--fg)}
+.stat{padding-top:1.2rem}
+.stat b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(3rem,7vw,6rem);line-height:.9}
+.stat b sup{font-family:var(--serif);font-style:italic;color:var(--acc-sm);font-size:.45em}
+.stat .lbl{font-size:.75rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--fg-50)}
+
+/* why me */
+.why-wrap{margin-top:clamp(4rem,8vw,7rem)}
+.why{display:grid;grid-template-columns:repeat(3,1fr);column-gap:clamp(1.5rem,3vw,3rem);border-top:1.5px solid var(--fg-15)}
+.why-item{padding:1.8rem 0;border-bottom:1.5px solid var(--fg-15)}
+.why-item i{font-family:var(--serif);font-style:italic;color:var(--acc-sm);font-size:1.3rem}
+.why-item h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(1.3rem,2vw,1.7rem);line-height:1.05;margin:.5rem 0 .55rem}
+.why-item p{color:var(--fg-70);font-size:.94rem;max-width:36ch}
+
+/* toolkit */
+.toolkit{margin-top:clamp(4rem,8vw,7rem)}
+.tk-row{display:grid;grid-template-columns:minmax(180px,.8fr) 2fr;gap:1.5rem;align-items:center;padding:1.6rem 0;border-top:1.5px solid var(--fg-15)}
+.tk-row:last-child{border-bottom:1.5px solid var(--fg-15)}
+.tk-label{display:flex;align-items:baseline;gap:.9rem}
+.tk-label i{font-family:var(--serif);font-style:italic;color:var(--acc-sm);font-size:1.3rem}
+.tk-label b{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(1.3rem,2.2vw,1.9rem);letter-spacing:.01em}
+.chips{display:flex;flex-wrap:wrap;gap:.55rem}
+.chip{display:inline-flex;align-items:center;gap:.55rem;padding:.6rem 1rem;border:1.5px solid var(--fg-15);border-radius:999px;font-weight:600;font-size:.88rem;transition:background .35s var(--ease),color .35s var(--ease),border-color .35s,transform .35s var(--ease)}
+.chip .mono{font-family:var(--display);font-size:.8rem;color:var(--acc-sm);letter-spacing:.04em;transition:color .35s}
+.chip:hover{background:var(--accent);border-color:var(--accent);color:var(--paper);transform:translateY(-3px)}
+.chip:hover .mono{color:var(--paper)}
+
+/* work: horizontal cinematic track */
+.work-pin{overflow:hidden}
+.work-track{display:flex;gap:clamp(1.2rem,2.4vw,2.2rem);padding:0 var(--gutter);width:max-content}
+.p-card{position:relative;width:min(62vw,820px);flex:none;text-align:left;cursor:pointer}
+.p-media{position:relative;aspect-ratio:16/10;border-radius:22px;overflow:hidden;background:var(--fg-08)}
+.p-media img{width:100%;height:100%;object-fit:cover;object-position:top;transform:scale(1.12);transition:transform 1.1s var(--ease)}
+.p-card:hover .p-media img{transform:scale(1.02)}
+.p-media::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,color-mix(in srgb,var(--ink) 55%,transparent));opacity:.9}
+.p-shots{position:absolute;top:1rem;left:1rem;z-index:2;background:var(--paper);color:var(--ink);font-size:.7rem;font-weight:700;letter-spacing:.08em;padding:.35rem .75rem;border-radius:999px}
+.p-flag{position:absolute;top:1rem;right:1rem;z-index:2;background:var(--accent);color:var(--paper);font-size:.7rem;font-weight:800;letter-spacing:.08em;padding:.35rem .75rem;border-radius:999px}
+.p-num{position:absolute;right:1.2rem;bottom:.6rem;z-index:2;font-family:var(--display);font-size:clamp(3rem,6vw,5.5rem);line-height:1;color:var(--paper);opacity:.95}
+.p-info{display:flex;justify-content:space-between;align-items:flex-start;gap:1rem;margin-top:1.1rem}
+.p-tag{font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--acc-sm)}
+.p-name{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(1.5rem,2.6vw,2.3rem);line-height:1.02;margin-top:.25rem}
+.p-desc{color:var(--fg-70);font-size:.92rem;margin-top:.5rem;max-width:56ch}
+.p-tech{display:flex;flex-wrap:wrap;gap:.35rem;justify-content:flex-end;max-width:260px}
+.pill-sm{font-size:.68rem;font-weight:700;padding:.25rem .6rem;border:1.5px solid var(--fg-15);border-radius:999px;white-space:nowrap}
+.work-end{width:min(40vw,420px);flex:none;display:flex;flex-direction:column;justify-content:center;gap:1.2rem;padding-left:2vw}
+
+/* live sites */
+.live-list{border-top:1.5px solid var(--fg-15)}
+.live-row{position:relative;display:grid;grid-template-columns:64px 1fr auto 52px;gap:1.5rem;align-items:center;padding:1.7rem .4rem;border-bottom:1.5px solid var(--fg-15);isolation:isolate;overflow:hidden;transition:color .45s var(--ease)}
+.live-row::before{content:'';position:absolute;inset:0;z-index:-1;background:var(--accent);transform:scaleY(0);transform-origin:bottom;transition:transform .55s var(--ease)}
+.live-row:hover::before,.live-row:focus-visible::before{transform:scaleY(1)}
+.live-row:hover,.live-row:focus-visible{color:var(--paper)}
+.live-num{font-family:var(--serif);font-style:italic;font-size:1.4rem;color:var(--acc-sm);transition:color .45s}
+.live-main{transition:transform .55s var(--ease)}
+.live-row:hover .live-main{transform:translateX(12px)}
+.live-name{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(1.5rem,3.2vw,2.7rem);line-height:1}
+.live-desc{color:var(--fg-70);font-size:.92rem;margin-top:.35rem;transition:color .45s}
+.live-url{font-size:.74rem;font-weight:700;letter-spacing:.08em;color:var(--fg-50);transition:color .45s;text-align:right;overflow-wrap:anywhere}
+.live-row:hover .live-num,.live-row:hover .live-desc,.live-row:hover .live-url{color:color-mix(in srgb,var(--paper) 85%,transparent)}
+.live-arrow{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--fg-15);display:grid;place-items:center;transition:border-color .45s,background .45s,color .45s,transform .55s var(--ease)}
+.live-arrow svg{width:16px;height:16px}
+.live-row:hover .live-arrow{background:var(--paper);border-color:var(--paper);color:var(--accent);transform:rotate(-45deg)}
+
+/* creative work */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:2.2rem}
+.filter{padding:.55rem 1.05rem;border:1.5px solid var(--fg-15);border-radius:999px;font-size:.82rem;font-weight:700;transition:background .3s,color .3s,border-color .3s}
+.filter:hover{border-color:var(--accent);color:var(--acc-sm)}
+.filter[aria-pressed="true"]{background:var(--fg);border-color:var(--fg);color:var(--bg)}
+.design-grid{columns:3 300px;column-gap:1.4rem}
+.design-card{position:relative;display:block;width:100%;break-inside:avoid;margin:0 0 1.4rem;border-radius:18px;overflow:hidden;cursor:zoom-in;text-align:left;background:var(--fg-08)}
+.design-card.hide{display:none}
+.design-card img{width:100%;height:auto;max-height:640px;object-fit:cover;object-position:top;transition:transform 1s var(--ease)}
+.design-card:hover img{transform:scale(1.05)}
+.d-cap{position:absolute;inset:auto 0 0 0;padding:2.6rem 1.2rem 1.1rem;background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--ink) 88%,transparent));color:var(--paper);transform:translateY(35%);opacity:0;transition:transform .6s var(--ease),opacity .6s var(--ease)}
+.design-card:hover .d-cap,.design-card:focus-visible .d-cap{transform:none;opacity:1}
+.d-cat{font-size:.66rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;opacity:.75}
+.d-name{font-weight:700;font-size:1rem;line-height:1.3;margin-top:.15rem}
+
+/* video work */
+.v-card{display:block;width:100%;text-align:left;cursor:pointer}
+.v-feature{margin-bottom:clamp(1.6rem,3vw,2.6rem)}
+.v-media{position:relative;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:var(--fg-08)}
+.v-media img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--ease)}
+.v-card:hover .v-media img{transform:scale(1.05)}
+.v-media::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,color-mix(in srgb,var(--ink) 70%,transparent))}
+.v-play{position:absolute;left:50%;top:50%;z-index:2;width:clamp(54px,6vw,76px);aspect-ratio:1;border-radius:50%;background:var(--accent);color:var(--paper);display:grid;place-items:center;transform:translate(-50%,-50%);transition:transform .5s var(--ease);animation:ring 2.4s ease infinite}
+.v-feature .v-play{width:clamp(70px,9vw,120px)}
+.v-play svg{width:36%;height:36%;margin-left:8%}
+.v-card:hover .v-play{transform:translate(-50%,-50%) scale(1.12)}
+@keyframes ring{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 55%,transparent)}100%{box-shadow:0 0 0 22px transparent}}
+.v-dur{position:absolute;right:1rem;top:1rem;z-index:2;background:var(--paper);color:var(--ink);font-size:.72rem;font-weight:800;letter-spacing:.06em;padding:.3rem .7rem;border-radius:999px}
+.v-over{position:absolute;left:clamp(1.2rem,3vw,2.2rem);right:clamp(1.2rem,3vw,2.2rem);bottom:clamp(1.2rem,3vw,2rem);z-index:2;color:var(--paper)}
+.v-over .p-tag{color:color-mix(in srgb,var(--paper) 80%,transparent)}
+.v-over .v-big{font-family:var(--display);text-transform:uppercase;font-size:clamp(2rem,5vw,4.4rem);line-height:.95;margin-top:.3rem}
+.v-over p{max-width:60ch;font-size:.95rem;opacity:.85;margin-top:.4rem}
+.v-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.4rem,2.6vw,2.2rem)}
+.v-info{margin-top:1rem}
+.v-info .p-name{font-size:clamp(1.35rem,2vw,1.8rem)}
+.v-end{border:1.5px solid var(--fg-15);border-radius:22px;padding:1.6rem;display:flex;flex-direction:column;justify-content:space-between;gap:1.5rem}
+.v-end .h-lg{font-size:clamp(2rem,3.4vw,3rem)}
+.vbox{display:none;position:fixed;inset:0;z-index:2100;background:color-mix(in srgb,var(--ink) 95%,transparent);align-items:center;justify-content:center;padding:4.5rem 1.2rem 2rem}
+.vbox.open{display:flex}
+.vbox-in{width:min(1200px,100%);animation:modalIn .5s var(--ease)}
+.vbox video{display:block;width:100%;max-height:calc(100vh - 12rem);border-radius:14px;background:#000}
+.vbox-cap{color:var(--paper);margin-top:1rem;display:flex;align-items:baseline;gap:1rem;flex-wrap:wrap}
+.vbox-cap .p-tag{color:color-mix(in srgb,var(--accent) 55%,var(--paper))}
+.vbox-title{font-family:var(--display);text-transform:uppercase;font-size:clamp(1.4rem,3vw,2.2rem);line-height:1}
+
+/* experience timeline */
+.two-col{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2.5rem,6vw,6rem)}
+.col-title{font-family:var(--serif);font-style:italic;font-size:clamp(1.6rem,2.6vw,2.2rem);margin-bottom:1.5rem;display:flex;align-items:baseline;gap:.7rem}
+.col-title b{font-family:var(--display);font-style:normal;font-weight:400;font-size:.8rem;letter-spacing:.2em;color:var(--acc-sm)}
+.timeline{position:relative;padding-left:2rem}
+.tl-line{position:absolute;left:0;top:.4rem;bottom:.4rem;width:1.5px;background:var(--fg-15)}
+.tl-line i{position:absolute;inset:0;background:var(--accent);transform-origin:top;transform:scaleY(1)}
+html.motion .tl-line i{transform:scaleY(0)}
+.tl-item{position:relative;padding:0 0 2.2rem}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{content:'';position:absolute;left:calc(-2rem - 6px);top:.35rem;width:13px;height:13px;border-radius:50%;background:var(--bg);border:2px solid var(--accent)}
+.tl-item.now::before{background:var(--accent)}
+.tl-meta{font-size:.7rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--acc-sm)}
+.tl-title{font-weight:800;font-size:1.15rem;letter-spacing:-.01em;margin-top:.2rem}
+.tl-org{font-size:.9rem;color:var(--fg-70);font-weight:600}
+.tl-desc{font-size:.92rem;color:var(--fg-70);margin-top:.45rem;max-width:52ch}
+
+/* certificates */
+.cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2vw,1.6rem)}
+.cert{display:flex;flex-direction:column;justify-content:space-between;gap:2.6rem;min-height:250px;padding:1.6rem;border:1.5px solid var(--fg-15);border-radius:22px;transition:border-color .4s,transform .5s var(--ease),background .4s}
+.cert:hover{border-color:var(--accent);transform:translateY(-6px);background:color-mix(in srgb,var(--accent) 7%,transparent)}
+.cert-top{display:flex;justify-content:space-between;align-items:center}
+.cert-top i{font-family:var(--serif);font-style:italic;color:var(--acc-sm);font-size:1.6rem}
+.cert-ico{width:48px;height:48px;border-radius:50%;background:var(--accent);color:var(--paper);display:grid;place-items:center}
+.cert-ico svg{width:20px;height:20px}
+.cert-name{font-weight:800;font-size:1.15rem;line-height:1.3;letter-spacing:-.01em}
+.cert-org{font-size:.86rem;color:var(--fg-70);margin-top:.35rem}
+
+/* contact */
+.contact{overflow:hidden}
+.big-lines{font-family:var(--display);text-transform:uppercase;font-size:clamp(3.6rem,13vw,13rem);line-height:.86;white-space:nowrap}
+.big-lines .bl{display:block}
+.big-lines .bl:nth-child(2){font-family:var(--serif);font-style:italic;text-transform:none;color:var(--acc-sm);padding-left:12vw}
+.big-lines .bl:nth-child(3){text-align:right}
+.contact-row{display:grid;grid-template-columns:1.2fr .8fr;gap:2.5rem;align-items:end;margin-top:clamp(3rem,6vw,5rem)}
+.mail{font-family:var(--sans);font-weight:800;font-size:clamp(1.3rem,3.4vw,2.8rem);letter-spacing:-.03em;overflow-wrap:anywhere}
+.mail:hover{color:var(--acc-sm)}
+.magnet{position:relative;width:clamp(150px,15vw,190px);aspect-ratio:1;border-radius:50%;background:var(--accent);color:var(--paper);display:grid;place-items:center;text-align:center;font-weight:800;font-size:.95rem;line-height:1.2;justify-self:end;transition:transform .3s var(--ease)}
+.magnet span{pointer-events:none}
+.socials{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.social{display:inline-flex;align-items:center;gap:.5rem;padding:.55rem 1rem;border:1.5px solid var(--fg-15);border-radius:999px;font-weight:700;font-size:.82rem;transition:border-color .3s,color .3s}
+.social:hover{border-color:var(--accent);color:var(--acc-sm)}
+.social svg{width:15px;height:15px}
+footer.foot{border-top:1.5px solid var(--fg-15);padding:2rem 0 2.4rem;font-size:.82rem;color:var(--fg-50)}
+.foot-in{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center}
+.foot-in a:hover{color:var(--acc-sm)}
+.verse{font-family:var(--serif);font-style:italic;font-size:1rem;color:var(--fg-70)}
+
+/* ---------- modals & viewer ---------- */
+.modal-bg{display:none;position:fixed;inset:0;z-index:2000;background:color-mix(in srgb,var(--ink) 78%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);align-items:center;justify-content:center;padding:1rem}
+.modal-bg.open{display:flex}
+.modal{position:relative;width:100%;max-width:860px;max-height:92vh;overflow-y:auto;overscroll-behavior:contain;background:var(--paper);color:var(--ink);border-radius:26px;animation:modalIn .6s var(--ease)}
+@keyframes modalIn{from{opacity:0;transform:translateY(40px) scale(.97)}}
+.modal ::selection{color:var(--paper)}
+.modal-close{position:absolute;top:1rem;right:1rem;z-index:5;width:42px;height:42px;border-radius:50%;background:var(--ink);color:var(--paper);display:grid;place-items:center;transition:background .3s,transform .4s var(--ease)}
+.modal-close:hover{background:var(--accent);transform:rotate(90deg)}
+.modal-close svg{width:16px;height:16px}
+.pm-hero{display:block;width:100%;aspect-ratio:16/9;overflow:hidden;cursor:zoom-in;position:relative;background:color-mix(in srgb,var(--ink) 8%,transparent)}
+.pm-hero img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pm-hero .hint{position:absolute;left:1rem;bottom:1rem;background:var(--ink);color:var(--paper);font-size:.72rem;font-weight:700;padding:.35rem .8rem;border-radius:999px}
+.pm-body{padding:clamp(1.4rem,4vw,2.6rem)}
+.pm-tag{font-size:.7rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
+.pm-title{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(2rem,4vw,3rem);line-height:1;margin:.4rem 0 .9rem}
+.pm-desc{color:color-mix(in srgb,var(--ink) 72%,transparent);margin-bottom:1rem}
+.pm-tech{display:flex;flex-wrap:wrap;gap:.35rem}
+.pm-tech .pill-sm{border-color:color-mix(in srgb,var(--ink) 18%,transparent)}
+.pm-gal-lbl{font-size:.68rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:color-mix(in srgb,var(--ink) 50%,transparent);margin:1.8rem 0 .7rem}
+.pm-imgs{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}
+.pm-sub{aspect-ratio:16/10;border-radius:12px;overflow:hidden;cursor:zoom-in;background:color-mix(in srgb,var(--ink) 8%,transparent);transition:transform .4s var(--ease)}
+.pm-sub:hover{transform:translateY(-4px)}
+.pm-sub img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pm-link{margin-top:1.6rem}
+.modal .btn-solid{background:var(--ink);color:var(--paper)}
+#contactModal .modal{max-width:580px}
+.contact-body{padding:clamp(1.6rem,4vw,2.8rem)}
+.contact-body h2{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(2rem,5vw,2.8rem);line-height:1}
+.contact-body h2 em{font-family:var(--serif);font-style:italic;text-transform:none;color:var(--accent)}
+.contact-body .sub{color:color-mix(in srgb,var(--ink) 70%,transparent);margin:.6rem 0 1.6rem}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fg{margin-bottom:1rem}
+.fg label{display:block;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.35rem}
+.fg input,.fg textarea,.fg select{width:100%;font:inherit;color:var(--ink);background:transparent;border:0;border-bottom:1.5px solid color-mix(in srgb,var(--ink) 22%,transparent);padding:.65rem 0;outline:none;transition:border-color .3s;border-radius:0}
+.fg input:focus,.fg textarea:focus,.fg select:focus{border-color:var(--accent)}
+.fg textarea{resize:vertical;min-height:110px}
+.fg .msg{display:none;font-size:.75rem;color:#C21E2B;margin-top:.3rem;font-weight:600}
+.fg.err input,.fg.err textarea,.fg.err select{border-color:#C21E2B}
+.fg.err .msg{display:block}
+.btn-submit{width:100%;justify-content:center;margin-top:.6rem}
+.form-note{font-size:.78rem;color:color-mix(in srgb,var(--ink) 60%,transparent);margin-top:.8rem;text-align:center}
+.form-status{display:none;text-align:center;padding:2rem 0 .5rem}
+.form-status .ico{font-family:var(--display);font-size:3rem;color:var(--accent);line-height:1}
+.form-status h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:1.8rem;margin:.4rem 0}
+.form-status p{color:color-mix(in srgb,var(--ink) 70%,transparent)}
+.form-status a{color:var(--accent);font-weight:700}
+.lightbox{display:none;position:fixed;inset:0;z-index:2100;background:color-mix(in srgb,var(--ink) 95%,transparent);align-items:center;justify-content:center;padding:4rem 4.5rem}
+.lightbox.open{display:flex}
+.lb-stage{max-width:100%;max-height:100%;overflow:auto;border-radius:10px}
+.lb-stage img{max-width:min(1400px,100%);height:auto;border-radius:10px;margin:0 auto;animation:modalIn .5s var(--ease)}
+.lb-stage.fit img{max-height:calc(100vh - 8rem);width:auto}
+.lb-btn{position:fixed;width:46px;height:46px;border-radius:50%;background:color-mix(in srgb,var(--paper) 14%,transparent);color:var(--paper);display:grid;place-items:center;transition:background .3s}
+.lb-btn:hover{background:var(--accent)}
+.lb-btn[hidden]{display:none}
+.lb-btn svg{width:20px;height:20px}
+.lb-close{top:18px;right:20px}
+.lb-prev{left:14px;top:50%;transform:translateY(-50%)}
+.lb-next{right:14px;top:50%;transform:translateY(-50%)}
+.lb-count{position:fixed;top:28px;left:50%;transform:translateX(-50%);color:var(--paper);font-size:.8rem;font-weight:700;letter-spacing:.12em;opacity:.8}
+.to-top{position:fixed;right:18px;bottom:20px;z-index:1300;width:48px;height:48px;border-radius:50%;background:var(--accent);color:var(--paper);display:grid;place-items:center;opacity:0;transform:translateY(14px) scale(.8);pointer-events:none;transition:opacity .4s,transform .4s var(--ease)}
+.to-top.visible{opacity:1;transform:none;pointer-events:auto}
+.to-top svg{width:18px;height:18px}
+
+/* ---------- responsive ---------- */
+@media(max-width:1100px){
+  .nav{display:none}
+  .menu-btn{display:grid}
+  .top-r .btn{display:none}
+}
+@media(max-width:1024px){
+  .about-grid,.two-col,.contact-row{grid-template-columns:1fr}
+  .about-photo{max-width:440px}
+  .magnet{justify-self:start}
+  .why{grid-template-columns:repeat(2,1fr)}
+  .cert-grid{grid-template-columns:repeat(2,1fr)}
+  .v-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:900px){
+  .work-track{flex-direction:column;width:auto}
+  .p-card{width:100%}
+  .work-end{width:auto;padding:1rem 0 0}
+  .p-info{flex-direction:column}
+  .p-tech{justify-content:flex-start;max-width:none}
+  .live-row{grid-template-columns:44px 1fr 44px}
+  .live-url{display:none}
+  .live-arrow{width:44px;height:44px}
+}
+@media(max-width:760px){
+  .hero{padding-top:96px}
+  .hero-meta .hide-sm{display:none}
+  .hero-stage{display:flex;flex-direction:column;align-items:flex-start;min-height:0}
+  .giant{top:0;margin-top:0;font-size:40vw}
+  .portrait{width:min(74vw,330px);margin:26vw auto 0}
+  .hero-hello,.hero-role{position:relative;left:auto;right:auto;bottom:auto;max-width:none;text-align:left;margin-top:2rem;padding:0 var(--gutter)}
+  .hero-role{margin-top:1.2rem}
+  .scroll-cue{display:none}
+  .stats{grid-template-columns:repeat(2,1fr);row-gap:1.5rem}
+  .why{grid-template-columns:1fr}
+  .v-grid{grid-template-columns:1fr}
+  .v-over p{display:none}
+  .tk-row{grid-template-columns:1fr;gap:.9rem}
+  .cert-grid{grid-template-columns:1fr}
+  .cert{min-height:0}
+  .facts{grid-template-columns:1fr}
+  .fact:nth-child(odd){padding-right:0}
+  .form-row{grid-template-columns:1fr}
+  .pm-imgs{grid-template-columns:repeat(2,1fr)}
+  .lightbox{padding:3.5rem .5rem}
+  .lb-prev,.lb-next{top:auto;bottom:18px;transform:none}
+  .lb-prev{left:calc(50% - 56px)}.lb-next{right:calc(50% - 56px)}
+  .big-lines .bl:nth-child(2){padding-left:6vw}
+  .live-row{grid-template-columns:1fr 40px;gap:1rem}
+  .live-num{display:none}
+  .live-arrow{width:40px;height:40px}
+}
+@media(hover:none){.cursor,.cursor-ring{display:none}}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
 </head>
-
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"></div><div class="cursor-ring" aria-hidden="true"><span>View</span></div>
 
-<!-- SIDEBAR -->
-<nav class="sidebar">
-<div class="sidebar-logo">
-    <img src="images/dahn.jpg" alt="Dahn Reymart" class="logo-icon" style="width:44px;height:44px;border-radius:12px;object-fit:cover;border:2px solid var(--accent);box-shadow:var(--shadow-accent);">
-    <h2>Dahn Reymart<br>D. Capiong</h2>
-</div>
-    <div class="sidebar-nav">
-        <a class="nav-item active" href="#hero" onclick="scrollTo('hero')">
-            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
-            Home
-        </a>
-        <a class="nav-item" href="#about">
-            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
-            About
-        </a>
-        <a class="nav-item" href="#projects">
-            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg>
-            Projects
-        </a>
-        <a class="nav-item" href="#experience">
-            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-            Experience
-        </a>
-        <a class="nav-item" href="#techstack">
-            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
-            Skills
-        </a>
-        <a class="nav-item" href="#certificates">
-            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
-            Certificates
-        </a>
-        <a class="nav-item" href="#contact">
-            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-            Contact
-        </a>
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a href="#home" class="logo" aria-label="Dahn Capiong — back to top">DC<i>.</i></a>
+    <ul class="nav">
+      <li><a href="#about"><span>About</span><span>About</span></a></li>
+      <li><a href="#work"><span>Work</span><span>Work</span></a></li>
+      <li><a href="#live"><span>Live sites</span><span>Live sites</span></a></li>
+      <li><a href="#creative"><span>Creative</span><span>Creative</span></a></li>
+      <li><a href="#videos"><span>Videos</span><span>Videos</span></a></li>
+      <li><a href="#experience"><span>Journey</span><span>Journey</span></a></li>
+      <li><a href="#contact"><span>Contact</span><span>Contact</span></a></li>
+    </ul>
+    <div class="top-r">
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Switch to light mode">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <button class="btn btn-solid btn-sm" type="button" data-open="contactModal">Let's talk
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h11M8.5 3.5 13 8l-4.5 4.5"/></svg></button>
+      <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
     </div>
-    <div class="sidebar-bottom">
-        <a href="#" class="download-cv" aria-label="Download CV (coming soon)">
-            <svg width="15" height="15" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-            Download CV
-        </a>
-    </div>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-label="Menu">
+  <a href="#about"><small>01</small>About</a>
+  <a href="#work"><small>02</small>Work</a>
+  <a href="#live"><small>03</small>Live sites</a>
+  <a href="#creative"><small>04</small>Creative</a>
+  <a href="#videos"><small>05</small>Videos</a>
+  <a href="#experience"><small>06</small>Journey</a>
+  <a href="#certificates"><small>07</small>Certificates</a>
+  <a href="#contact"><small>08</small>Contact</a>
+  <p class="menu-foot">dahnreymartc@gmail.com · Ayungon, Negros Oriental, PH</p>
 </nav>
 
-<!-- MAIN -->
-<main class="main">
+<main id="main">
 
-    <!-- TOP BAR -->
-    <div class="topbar">
-        <button class="dark-toggle" onclick="toggleTheme()" aria-label="Toggle light and dark mode">
-            <span id="themeLabel">☀️ Light Mode</span>
-            <div class="toggle-track"><div class="toggle-thumb"></div></div>
-        </button>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap hero-meta">
+    <span>Web Developer <span class="acc">/</span> WordPress Specialist <span class="hide-sm"><span class="acc">/</span> Social Media Manager</span></span>
+    <span class="pill">Available<span class="hide-sm">&nbsp;for freelance</span></span>
+  </div>
+  <div class="hero-stage">
+    <div class="giant" aria-hidden="true" data-giant>
+      <span class="g-half g-top">Dahn</span>
+      <span class="g-half g-bot">Dahn</span>
+      <svg class="blade" viewBox="0 0 100 100" preserveAspectRatio="none"><line class="edge" x1="-3" y1="90.8" x2="-3" y2="90.8"/><line class="core" x1="-3" y1="90.8" x2="-3" y2="90.8"/></svg>
+    </div>
+    <div class="portrait" data-portrait>
+      <div class="blob-line"></div>
+      <div class="blob"><img src="images/web/dahn-thumb.jpg" alt="Dahn Reymart D. Capiong" width="900" height="1195" fetchpriority="high"></div>
+      <div class="blob-dot" aria-hidden="true">&lt;/&gt;</div>
+    </div>
+    <div class="hero-hello" data-hero-copy>
+      <div class="hello">Hello, I'm</div>
+      <h1 class="hero-name">Dahn Reymart<br>D. Capiong</h1>
+      <p>I build and manage websites with clean structure and strong usability — efficient code, clear design, real results.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-solid btn-sm" href="#work">See my work <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h11M8.5 3.5 13 8l-4.5 4.5"/></svg></a>
+        <button class="btn btn-line btn-sm" type="button" data-open="contactModal" data-purpose="Schedule a call">Schedule a call</button>
+      </div>
+    </div>
+    <div class="hero-role" data-hero-copy>
+      <div class="role-card">
+        <small>Currently building</small>
+        <span class="rotator" id="rotator" aria-live="off">
+          <span class="on">Web Systems</span><span>WordPress Sites</span><span>Laravel Apps</span><span>Social Media</span>
+        </span>
+        <small style="margin-top:.5rem">Based in Ayungon, Negros Oriental, PH</small>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">Scroll<i></i></div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee">
+    <div class="marquee-group">Web Development <i class="star"></i> <em>clean code</em> <i class="star"></i> WordPress <i class="star"></i> <em>strong usability</em> <i class="star"></i> Laravel <i class="star"></i> Social Media <i class="star"></i></div>
+    <div class="marquee-group">Web Development <i class="star"></i> <em>clean code</em> <i class="star"></i> WordPress <i class="star"></i> <em>strong usability</em> <i class="star"></i> Laravel <i class="star"></i> Social Media <i class="star"></i></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="sec" id="about">
+  <div class="wrap">
+    <span class="eyebrow"><b>01</b>About me</span>
+    <p class="statement" id="statement">Clean structure, <em>strong</em> usability and code that <em>delivers</em> — websites built for the people who use them.</p>
+    <div class="about-grid">
+      <figure class="about-photo" data-clip>
+        <img src="images/web/dahn-thumb.jpg" alt="Portrait of Dahn Reymart D. Capiong" width="900" height="1195" loading="lazy" data-parallax>
+        <figcaption>BSIT · NORSU</figcaption>
+      </figure>
+      <div class="about-copy">
+        <h2 class="h-lg" data-split>Builder by trade, <em>learner</em> by habit.</h2>
+        <div style="height:1.6rem"></div>
+        <p data-reveal>I'm <strong>Dahn Reymart D. Capiong</strong>, a web developer from Ayungon, Negros Oriental. I studied Information Technology at Negros Oriental State University and build websites and systems for clients on a freelance, commission basis.</p>
+        <p data-reveal>I focus on efficient code and clear design — from landing pages and WordPress sites to full-stack PHP and Laravel applications like inventory, booking and HR management systems.</p>
+        <p data-reveal>I'm also the Web Content Coordinator for the Municipality of Ayungon, working on the Government Website Template, and I handle social media for clients — content, graphics in Canva and video edits in CapCut.</p>
+        <div class="facts" data-reveal>
+          <div class="fact"><small>Location</small><b>Ayungon, Negros Oriental, PH</b></div>
+          <div class="fact"><small>Status</small><b class="live">Freelance · Available</b></div>
+          <div class="fact"><small>Email</small><b><a class="link-u" href="mailto:dahnreymartc@gmail.com">dahnreymartc@gmail.com</a></b></div>
+          <div class="fact"><small>Response time</small><b>Within 24 hours</b></div>
+        </div>
+        <button class="btn btn-solid" type="button" data-open="contactModal" data-reveal>Work with me <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h11M8.5 3.5 13 8l-4.5 4.5"/></svg></button>
+      </div>
     </div>
 
-    <!-- HERO -->
-    <section id="hero" style="margin-bottom:24px;">
-        <div class="hero-grid">
-            <!-- Hero Left -->
-            <div class="hero-card">
-                <div class="available-badge">
-                    <span class="available-dot"></span>
-                    Available for work
-                </div>
-                <p class="hero-intro">Hello, I'm</p>
-                <h1 class="hero-name">Dahn Reymart<br><span>D. Capiong</span></h1>
-                <div class="hero-underline"></div>
-                <p class="hero-role">Web Developer | WordPress Specialist | Social Media Manager</p>
-                <p class="hero-desc">I build and manage websites with clean structure and strong usability. I focus on efficient code and clear design to deliver digital solutions that drive results.</p>
-                <div class="hero-btns">
-                    <button class="btn-primary" onclick="openScheduler()">
-                        <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
-                        Schedule a Call
-                    </button>
-                    <a href="mailto:dahnreymartc@gmail.com" class="btn-secondary">
-                        <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                        Send Email
-                    </a>
-                </div>
-                <div class="hero-social">
-                    <span>Let's connect</span>
-                    <a href="https://www.facebook.com/dahnreymart.dejos" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook">
-                        <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-                    </a>
-                    <a href="https://www.linkedin.com/in/dahn-reymart-capiong-b7571a317?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
-                        <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                    </a>
-
-                    <a href="https://www.instagram.com/dahn_reymart" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
-                        <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
-                    </a>
-                </div>
-            </div>
-
-            <!-- Profile Card -->
-            <div class="profile-card">
-                <div class="profile-img-wrapper">
-                    <div class="profile-img-ring">
-                        <img src="images/dahn.jpg" alt="Dahn Reymart">
-                        <div class="code-badge">&lt;/&gt;</div>
-                    </div>
-                </div>
-                <div class="profile-info-item">
-                    <div class="info-icon">
-                        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-                    </div>
-                    <div>
-                        <div class="info-label">Location</div>
-                        <div class="info-value">Ayungon, Central Visayas, PH</div>
-                    </div>
-                </div>
-                <div class="profile-info-item">
-                    <div class="info-icon">
-                        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                    </div>
-                    <div>
-                        <div class="info-label">Email</div>
-                        <div class="info-value">dahnreymartc@gmail.com</div>
-                    </div>
-                </div>
-                <div class="profile-info-item">
-                    <div class="info-icon">
-                        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                    </div>
-                    <div>
-                        <div class="info-label">Status</div>
-                        <div class="info-value">Freelance · Available</div>
-                    </div>
-                </div>
-                <div class="profile-info-item">
-                    <div class="info-icon">
-                        <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-                    </div>
-                    <div>
-                        <div class="info-label">Response Time</div>
-                        <div class="info-value">Within 24 hours</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTENT GRID -->
-    <div class="content-grid">
-        <!-- LEFT COLUMN -->
-        <div class="col-left">
-
-            <!-- ABOUT / WHY ME -->
-            <section id="about" class="card reveal">
-                <div class="card-header">
-                    <div class="card-title">
-                        <div class="card-title-icon">
-                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg>
-                        </div>
-                        What I Bring to the Table
-                    </div>
-                </div>
-                <div class="why-grid stagger">
-                    <div class="why-item">
-                        <h4><span class="why-dot"></span>Full-Stack Capability</h4>
-                        <p>End-to-end development from design to deployment with seamless integration.</p>
-                    </div>
-                    <div class="why-item">
-                        <h4><span class="why-dot"></span>Result-Oriented Approach</h4>
-                        <p>I focus on creating solutions that meet your needs and deliver measurable results.</p>
-                    </div>
-                    <div class="why-item">
-                        <h4><span class="why-dot"></span>Modern Tech Stack</h4>
-                        <p>Current technologies and best practices for scalable, future-proof code.</p>
-                    </div>
-                    <div class="why-item">
-                        <h4><span class="why-dot"></span>Multi-Platform Experience</h4>
-                        <p>From web development to social media management across all digital fronts.</p>
-                    </div>
-                    <div class="why-item">
-                        <h4><span class="why-dot"></span>Quick Learner</h4>
-                        <p>Continuously expanding skills through learning and hands-on projects.</p>
-                    </div>
-                    <div class="why-item">
-                        <h4><span class="why-dot"></span>Professional & Reliable</h4>
-                        <p>Committed to delivering high-quality work and building long-term relationships.</p>
-                    </div>
-                </div>
-            </section>
-
-            <!-- FEATURED PROJECTS -->
-            <section id="projects" class="card reveal">
-                <div class="card-header">
-                    <div class="card-title">
-                        <div class="card-title-icon">
-                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6z"/></svg>
-                        </div>
-                        Featured Projects
-                    </div>
-                    <a href="#" class="view-all" onclick="openViewAll()">View All →</a>
-                </div>
-                <div class="projects-grid">
-                    <div class="project-card project-card-flagship" onclick="openProject('project9')">
-                        <img src="./images/ayungon/ayungon.png" alt="Ayungon Website" class="project-img" loading="lazy">
-                        <div class="project-info">
-                            <div class="project-card-footer">
-                                <div>
-                                    <div class="project-title">Ayungon Website</div>
-                                    <div class="project-desc">Official Municipality of Ayungon government website</div>
-                                    <div class="project-url">ayungon.gov.ph</div>
-                                </div>
-                                <svg class="ext-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card" onclick="openProject('project1')">
-                        <img src="./images/project 1.png" alt="First Aid" class="project-img" loading="lazy">
-                        <div class="project-info">
-                            <div class="project-card-footer">
-                                <div>
-                                    <div class="project-title">First Aid Knowledge Based</div>
-                                    <div class="project-desc">Basic first aid knowledge system</div>
-                                    <div class="project-url">first-aid.dev</div>
-                                </div>
-                                <svg class="ext-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card" onclick="openProject('project2')">
-                        <img src="./images/project 2.png" alt="JETJAIRO" class="project-img" loading="lazy">
-                        <div class="project-info">
-                            <div class="project-card-footer">
-                                <div>
-                                    <div class="project-title">JETJAIRO Booking System</div>
-                                    <div class="project-desc">Efficient booking platform</div>
-                                    <div class="project-url">jetjairo.com</div>
-                                </div>
-                                <svg class="ext-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card" onclick="openProject('project3')">
-                        <img src="./images/project 3.png" alt="Pharmacy" class="project-img" loading="lazy">
-                        <div class="project-info">
-                            <div class="project-card-footer">
-                                <div>
-                                    <div class="project-title">Pharmacy Inventory</div>
-                                    <div class="project-desc">Medicine tracking system</div>
-                                    <div class="project-url">pharmacy-inv.com</div>
-                                </div>
-                                <svg class="ext-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card" onclick="openProject('project6')">
-                        <img src="./images/inventory_warehouse/1.png" alt="Furniture" class="project-img" loading="lazy">
-                        <div class="project-info">
-                            <div class="project-card-footer">
-                                <div>
-                                    <div class="project-title">Furniture Inventory</div>
-                                    <div class="project-desc">Warehouse management</div>
-                                    <div class="project-url">furniture-inv.com</div>
-                                </div>
-                                <svg class="ext-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="project-card" onclick="openProject('project7')">
-                        <img src="./images/session/sessisson.png" alt="session" class="project-img" loading="lazy">
-                        <div class="project-info">
-                            <div class="project-card-footer">
-                                <div>
-                                    <div class="project-title">School Super Session</div>
-                                    <div class="project-desc">School Services</div>
-                                    <div class="project-url">school-inv.com</div>
-                                </div>
-                                <svg class="ext-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-card" onclick="openProject('project8')">
-                        <img src="./images/taste/taste.png" alt="tastelikit" class="project-img" loading="lazy">
-                        <div class="project-info">
-                            <div class="project-card-footer">
-                                <div>
-                                    <div class="project-title">Taste Like It Restaurant</div>
-                                    <div class="project-desc">Restaurant</div>
-                                    <div class="project-url">restaurant-inv.com</div>
-                                </div>
-                                <svg class="ext-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- TECH STACK -->
-            <section id="techstack" class="card reveal">
-                <div class="card-header">
-                    <div class="card-title">
-                        <div class="card-title-icon">
-                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
-                        </div>
-                        My Tech Stack
-                    </div>
-                    <a href="#techstack" class="view-all">Explore Skills →</a>
-                </div>
-                <p style="font-size:13px;color:var(--text-muted);margin-bottom:18px;">Technologies and tools I use to build modern and scalable web solutions.</p>
-                <div class="tech-section">
-                    <div class="tech-label">Frontend</div>
-                    <div class="tech-row">
-                        <span class="tech-badge">HTML5</span>
-                        <span class="tech-badge">CSS3</span>
-                        <span class="tech-badge">JavaScript</span>
-                        <span class="tech-badge">Tailwind CSS</span>
-                        <span class="tech-badge">Bootstrap</span>
-                    </div>
-                </div>
-                <div class="tech-section">
-                    <div class="tech-label">Backend</div>
-                    <div class="tech-row">
-                        <span class="tech-badge">PHP</span>
-                        <span class="tech-badge">Laravel</span>
-                        <span class="tech-badge">Python</span>
-                    </div>
-                </div>
-                <div class="tech-section">
-                    <div class="tech-label">Databases</div>
-                    <div class="tech-row">
-                        <span class="tech-badge">MySQL</span>
-                        <span class="tech-badge">PostgreSQL</span>
-                        <span class="tech-badge">MariaDB</span>
-                    </div>
-                </div>
-                <div class="tech-section">
-                    <div class="tech-label">CMS & Platforms</div>
-                    <div class="tech-row">
-                        <span class="tech-badge">WordPress</span>
-                        <span class="tech-badge">Webflow</span>
-                    </div>
-                </div>
-                <div class="tech-section">
-                    <div class="tech-label">Tools & Design</div>
-                    <div class="tech-row">
-                        <span class="tech-badge">Git</span>
-                        <span class="tech-badge">Figma</span>
-                        <span class="tech-badge">Canva</span>
-                        <span class="tech-badge">CapCut</span>
-                        <span class="tech-badge">WAMPSERVER</span>
-                    </div>
-                </div>
-            </section>
-
-            <!-- RECENT PROJECTS -->
-            <section class="card reveal">
-                <div class="card-header">
-                    <div class="card-title">
-                        <div class="card-title-icon">
-                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/></svg>
-                        </div>
-                        Recent Projects
-                    </div>
-                </div>
-                <div class="projects-grid">
-                    <a href="https://ayungonhrms.kesug.com/?i=1" target="_blank" rel="noopener noreferrer" class="recent-card">
-                        <h4>Ayungon HRMS</h4>
-                        <p>Human Resource Management System built with Laravel for the Municipality of Ayungon.</p>
-                        <span class="link">ayungonhrms.kesug.com</span>
-                    </a>
-                    <a href="https://kawaiiha.github.io/Ayungon-Tourist-spot/app/index.html" target="_blank" rel="noopener noreferrer" class="recent-card">
-                        <h4>Ayungon Tourist Spots</h4>
-                        <p>Tourist spots and their history</p>
-                        <span class="link">kawaiiha.github.io/Ayungon-Tourist-spot</span>
-                    </a>
-                    <a href="https://holidaycamp.infinityfreeapp.com" target="_blank" rel="noopener noreferrer" class="recent-card">
-                        <h4>Super Session Holiday-Camp</h4>
-                        <p>A kids activity site for school holiday fun with games and challenges.</p>
-                        <span class="link">holidaycamp.infinityfreeapp.com</span>
-                    </a>
-                    <a href="https://jabaldurm.lovable.app" target="_blank" rel="noopener noreferrer" class="recent-card">
-                        <h4>Mount Dharm in the Land of Balsamer</h4>
-                        <p>Introduction to the region with visual stories</p>
-                        <span class="link">jabaldurm.lovable.app</span>
-                    </a>
-                    <a href="https://genirikainventori.kesug.com/app/index.php" target="_blank" rel="noopener noreferrer" class="recent-card">
-                        <h4>TasteLike It Restaurant</h4>
-                        <p>Online Ordering Restaurant platform</p>
-                        <span class="link">genirikainventori.kesug.com</span>
-                    </a>
-                    <a href="https://kawaiiha.github.io/Manila-fashion_shopify/app/" target="_blank" rel="noopener noreferrer" class="recent-card">
-                        <h4>FMANILA FASHION</h4>
-                        <p>Online fashion store</p>
-                        <span class="link">kawaiiha.github.io/Manila-fashion_shopify</span>
-                    </a>
-                </div>
-            </section>
-
-            <!-- CERTIFICATES -->
-            <section id="certificates" class="card reveal">
-                <div class="card-header">
-                    <div class="card-title">
-                        <div class="card-title-icon">
-                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg>
-                        </div>
-                        Certificates & Training
-                    </div>
-                </div>
-                <div class="cert-grid stagger">
-                    <div class="cert-item">
-                        <div class="cert-icon">
-                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
-                        </div>
-                        <div>
-                            <div class="cert-name">Social Engineering Webinar</div>
-                            <div class="cert-org">Cybersecurity Awareness Training</div>
-                        </div>
-                    </div>
-                    <div class="cert-item">
-                        <div class="cert-icon">
-                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
-                        </div>
-                        <div>
-                            <div class="cert-name">Cybersecurity Introduction</div>
-                            <div class="cert-org">Information Security Fundamentals</div>
-                        </div>
-                    </div>
-                    <div class="cert-item">
-                        <div class="cert-icon">
-                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
-                        </div>
-                        <div>
-                            <div class="cert-name">Web Content Management on Government Web Template</div>
-                            <div class="cert-org">Government Digital Services Training</div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- CONTACT CTA -->
-            <section id="contact" class="contact-cta">
-                <div>
-                    <div class="section-eyebrow">Get In Touch</div>
-                    <h2>Let's Build Something Amazing Together!</h2>
-                    <p style="margin-top:8px;">I'm currently available for freelance projects. If you have a project in mind, let's talk!</p>
-                </div>
-                <form class="contact-form" onsubmit="handleContact(event)">
-                    <div class="form-row">
-                        <input class="form-input" type="text" placeholder="Your Name" required>
-                        <input class="form-input" type="email" placeholder="Your Email" required>
-                    </div>
-                    <input class="form-input" type="text" placeholder="Subject">
-                    <textarea class="form-input" rows="3" placeholder="Your Message" required></textarea>
-                    <button type="submit" class="btn-primary" style="justify-content:center;">
-                        <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"/></svg>
-                        Send Message
-                    </button>
-                </form>
-            </section>
-
-        </div>
-
-        <!-- RIGHT COLUMN -->
-        <div class="col-right">
-
-            <!-- EDUCATION -->
-            <div class="card">
-                <div class="card-header" style="margin-bottom:18px;">
-                    <div class="card-title">
-                        <div class="card-title-icon">
-                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path d="M12 14l9-5-9-5-9 5 9 5z"/><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>
-                        </div>
-                        Education
-                    </div>
-                </div>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-dot-col">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-line"></div>
-                        </div>
-                        <div class="timeline-content">
-                            <div class="timeline-year">2021</div>
-                            <div class="timeline-title">Bachelor of Science in Information Technology</div>
-                            <div class="timeline-sub">Negros Oriental State University</div>
-                            <div class="timeline-desc">BSIT Program</div>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot-col">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-line"></div>
-                        </div>
-                        <div class="timeline-content">
-                            <div class="timeline-year">2017</div>
-                            <div class="timeline-title">Senior High School</div>
-                            <div class="timeline-sub">Negros College</div>
-                            <div class="timeline-desc">Information and Communication Technology (ICT)</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- EXPERIENCE -->
-            <div id="experience" class="card">
-                <div class="card-header" style="margin-bottom:18px;">
-                    <div class="card-title">
-                        <div class="card-title-icon">
-                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
-                        </div>
-                        Experience
-                    </div>
-                </div>
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-dot-col">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-line"></div>
-                        </div>
-                        <div class="timeline-content">
-                            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
-                                <div class="timeline-title">Web Developer</div>
-                                <span class="timeline-badge" style="white-space:nowrap;">Feb 2025 – Present</span>
-                            </div>
-                            <div class="timeline-sub">Commission-Based · Freelance</div>
-                            <div class="timeline-desc">Building and delivering web projects for clients on a commission basis — from landing pages to full-stack web applications.</div>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot-col">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-line"></div>
-                        </div>
-                        <div class="timeline-content">
-                            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
-                                <div class="timeline-title">Web Content Management</div>
-                                <span class="timeline-badge" style="white-space:nowrap;">Jun 8, 2026</span>
-                            </div>
-                            <div class="timeline-sub">Municipality of Ayungon</div>
-                            <div class="timeline-desc">Managed and maintained web content on the official government web template, ensuring accurate and up-to-date public information.</div>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot-col">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-line"></div>
-                        </div>
-                        <div class="timeline-content">
-                            <div style="display:flex;justify-content:space-between;align-items:flex-start;">
-                                <div class="timeline-title">Intern – Treasurer's Office</div>
-                                <span class="timeline-badge">4 months</span>
-                            </div>
-                            <div class="timeline-sub">Municipality of Ayungon</div>
-                            <div class="timeline-desc">Gained hands-on experience in financial administration and public service operations.</div>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot-col">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-line"></div>
-                        </div>
-                        <div class="timeline-content">
-                            <div style="display:flex;justify-content:space-between;align-items:flex-start;">
-                                <div class="timeline-title">Intern</div>
-                                <span class="timeline-badge">2 months</span>
-                            </div>
-                            <div class="timeline-sub">Manulife Dumaguete</div>
-                            <div class="timeline-desc">Developed professional skills in the financial services industry.</div>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-dot-col">
-                            <div class="timeline-dot"></div>
-                            <div class="timeline-line"></div>
-                        </div>
-                        <div class="timeline-content">
-                            <div class="timeline-title">Professional Development</div>
-                            <div class="timeline-sub">Seminars and Webinars</div>
-                            <div class="timeline-desc">Continuously expanding knowledge through industry seminars and webinars on web development and technology trends.</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- SOCIAL LINKS -->
-            <div class="card">
-                <div class="card-header" style="margin-bottom:16px;">
-                    <div class="card-title">
-                        <div class="card-title-icon">
-                            <svg fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/></svg>
-                        </div>
-                        Social Links
-                    </div>
-                </div>
-                <div class="social-links-list">
-                    <a href="mailto:dahnreymartc@gmail.com" class="social-link-item">
-                        <img src="./images/social_logo/gmail.webp" alt="Gmail">
-                        <span>Email</span>
-                    </a>
-                    <a href="https://www.linkedin.com/in/dahn-reymart-capiong-b7571a317?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="social-link-item">
-                    <svg width="15" height="15" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-                        <span>linkedin</span>
-                    </a>
-
-
-                    <a href="https://www.facebook.com/dahnreymart.dejos" target="_blank" rel="noopener noreferrer" class="social-link-item">
-                        <img src="./images/social_logo/facebook.png" alt="Facebook">
-                        <span>Facebook</span>
-                    </a>
-                    <a href="https://www.instagram.com/dahn_reymart" target="_blank" rel="noopener noreferrer" class="social-link-item">
-                        <img src="./images/social_logo/instagram.png" alt="Instagram">
-                        <span>Instagram</span>
-                    </a>
-                </div>
-            </div>
-
-        </div>
+    <div class="stats">
+      <div class="stat"><b data-count="7">7</b><span class="lbl">Systems built</span></div>
+      <div class="stat"><b data-count="6">6</b><span class="lbl">Live sites</span></div>
+      <div class="stat"><b data-count="13">13</b><span class="lbl">Canva designs</span></div>
+      <div class="stat"><b><span data-count="18">18</span><sup>+</sup></b><span class="lbl">Tools &amp; tech</span></div>
     </div>
 
-    <!-- FOOTER -->
-    <footer>
-        <span>"Commit your work to the Lord, and your plans will be established."<br> — Proverbs 16:3</span>
+    <div class="why-wrap">
+      <div class="sec-head" style="margin-bottom:1.5rem"><h2 class="h-lg" data-split>What I <em>bring</em></h2></div>
+      <div class="why">
+        <div class="why-item" data-reveal><i>01</i><h3>Full-stack capability</h3><p>End-to-end development from design to deployment, with everything wired together.</p></div>
+        <div class="why-item" data-reveal><i>02</i><h3>Result-oriented</h3><p>Solutions that fit what you actually need and deliver results you can measure.</p></div>
+        <div class="why-item" data-reveal><i>03</i><h3>Modern tech stack</h3><p>Current tools and best practices for scalable, future-proof code.</p></div>
+        <div class="why-item" data-reveal><i>04</i><h3>Multi-platform</h3><p>From web development to social media management across every digital front.</p></div>
+        <div class="why-item" data-reveal><i>05</i><h3>Quick learner</h3><p>Always expanding my skills through hands-on projects, seminars and webinars.</p></div>
+        <div class="why-item" data-reveal><i>06</i><h3>Professional &amp; reliable</h3><p>Committed to high-quality work and long-term working relationships.</p></div>
+      </div>
+    </div>
 
-    </footer>
+    <div class="toolkit" id="skills">
+      <div class="sec-head" style="margin-bottom:1.5rem"><h2 class="h-lg" data-split>The <em>tech stack</em></h2></div>
+      <div class="tk-row" data-reveal>
+        <div class="tk-label"><i>01</i><b>Frontend</b></div>
+        <div class="chips"><span class="chip"><span class="mono">&lt;/&gt;</span>HTML5</span><span class="chip"><span class="mono">{ }</span>CSS3</span><span class="chip"><span class="mono">JS</span>JavaScript</span><span class="chip"><span class="mono">TW</span>Tailwind CSS</span><span class="chip"><span class="mono">B</span>Bootstrap</span></div>
+      </div>
+      <div class="tk-row" data-reveal>
+        <div class="tk-label"><i>02</i><b>Backend</b></div>
+        <div class="chips"><span class="chip"><span class="mono">php</span>PHP</span><span class="chip"><span class="mono">L</span>Laravel</span><span class="chip"><span class="mono">Py</span>Python</span></div>
+      </div>
+      <div class="tk-row" data-reveal>
+        <div class="tk-label"><i>03</i><b>Databases</b></div>
+        <div class="chips"><span class="chip"><span class="mono">SQL</span>MySQL</span><span class="chip"><span class="mono">PG</span>PostgreSQL</span><span class="chip"><span class="mono">M</span>MariaDB</span></div>
+      </div>
+      <div class="tk-row" data-reveal>
+        <div class="tk-label"><i>04</i><b>CMS &amp; platforms</b></div>
+        <div class="chips"><span class="chip"><span class="mono">W</span>WordPress</span><span class="chip"><span class="mono">Wf</span>Webflow</span></div>
+      </div>
+      <div class="tk-row" data-reveal>
+        <div class="tk-label"><i>05</i><b>Tools &amp; design</b></div>
+        <div class="chips"><span class="chip"><span class="mono">Git</span>Git</span><span class="chip"><span class="mono">Fg</span>Figma</span><span class="chip"><span class="mono">Cv</span>Canva</span><span class="chip"><span class="mono">Cc</span>CapCut</span><span class="chip"><span class="mono">W</span>WAMPSERVER</span></div>
+      </div>
+    </div>
+  </div>
+</section>
 
+<!-- WORK (dark scene) -->
+<section class="sec" id="work" data-scene="dark">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow"><b>02</b>Selected work</span><h2 class="h-xl" data-split style="margin-top:1rem">Featured <em>projects</em><span class="count" id="projCount">(07)</span></h2></div>
+      <p class="lead">Systems and websites I built — click any project to see the screenshots.</p>
+    </div>
+  </div>
+  <div class="work-pin" id="workPin">
+    <div class="work-track" id="workTrack"></div>
+  </div>
+</section>
+
+<!-- LIVE SITES -->
+<section class="sec" id="live">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow"><b>03</b>Recent projects</span><h2 class="h-xl" data-split style="margin-top:1rem">Live on <em>the web</em></h2></div>
+      <p class="lead">Recent builds you can open and try right now.</p>
+    </div>
+    <div class="live-list" id="liveList"></div>
+  </div>
+</section>
+
+<!-- CREATIVE WORK -->
+<section class="sec" id="creative">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow"><b>04</b>Made in Canva</span><h2 class="h-xl" data-split style="margin-top:1rem">Creative <em>work</em></h2></div>
+      <p class="lead">Social media ads, presentations, posters and infographics for clients and school projects.</p>
+    </div>
+    <div class="filters" id="dFilters" role="group" aria-label="Filter designs"></div>
+    <div class="design-grid" id="designGrid"></div>
+  </div>
+</section>
+
+<!-- VIDEO WORK (dark scene) -->
+<section class="sec" id="videos" data-scene="dark">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow"><b>05</b>Motion &amp; promos</span><h2 class="h-xl" data-split style="margin-top:1rem">Video <em>work</em><span class="count" id="vidCount">(06)</span></h2></div>
+      <p class="lead">Promo videos and walkthroughs I made for my systems and for the town — press play.</p>
+    </div>
+    <div id="videoFeature"></div>
+    <div class="v-grid" id="videoGrid"></div>
+  </div>
+</section>
+
+<!-- EXPERIENCE + EDUCATION -->
+<section class="sec" id="experience">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="eyebrow"><b>06</b>Background</span><h2 class="h-xl" data-split style="margin-top:1rem">The <em>journey</em></h2></div></div>
+    <div class="two-col">
+      <div>
+        <h3 class="col-title">Experience <b>05</b></h3>
+        <div class="timeline">
+          <div class="tl-line"><i></i></div>
+          <div class="tl-item now" data-reveal><div class="tl-meta">Feb 2025 – Present</div><div class="tl-title">Web Developer</div><div class="tl-org">Commission-based · Freelance</div><p class="tl-desc">Building and delivering web projects for clients on a commission basis — from landing pages to full-stack web applications.</p></div>
+          <div class="tl-item now" data-reveal><div class="tl-meta">June 2026</div><div class="tl-title">Web Content Coordinator</div><div class="tl-org">Municipality of Ayungon</div><p class="tl-desc">Coordinated and maintained web content on the official Government Website Template, keeping public information accurate and up to date.</p></div>
+          <div class="tl-item" data-reveal><div class="tl-meta">4 months</div><div class="tl-title">Intern — Treasurer's Office</div><div class="tl-org">Municipality of Ayungon</div><p class="tl-desc">Gained hands-on experience in financial administration and public service operations.</p></div>
+          <div class="tl-item" data-reveal><div class="tl-meta">2 months</div><div class="tl-title">Intern</div><div class="tl-org">Manulife Dumaguete</div><p class="tl-desc">Developed professional skills in the financial services industry.</p></div>
+          <div class="tl-item" data-reveal><div class="tl-meta">Continuous</div><div class="tl-title">Professional Development</div><div class="tl-org">Seminars &amp; webinars</div><p class="tl-desc">Continuously expanding my knowledge through seminars and webinars on web development, cybersecurity and technology trends.</p></div>
+        </div>
+      </div>
+      <div id="education">
+        <h3 class="col-title">Education <b>02</b></h3>
+        <div class="timeline">
+          <div class="tl-line"><i></i></div>
+          <div class="tl-item now" data-reveal><div class="tl-meta">2021</div><div class="tl-title">Bachelor of Science in Information Technology</div><div class="tl-org">Negros Oriental State University</div><p class="tl-desc">BSIT Program.</p></div>
+          <div class="tl-item" data-reveal><div class="tl-meta">2017</div><div class="tl-title">Senior High School — ICT Strand</div><div class="tl-org">Negros College</div><p class="tl-desc">Information and Communication Technology.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section class="sec" id="certificates">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow"><b>07</b>Credentials</span><h2 class="h-xl" data-split style="margin-top:1rem">Certificates <em>&amp; training</em></h2></div>
+      <p class="lead">Training in cybersecurity and government digital services.</p>
+    </div>
+    <div class="cert-grid" id="certGrid"></div>
+  </div>
+</section>
+
+<!-- CONTACT (dark scene) -->
+<section class="sec contact" id="contact" data-scene="dark">
+  <div class="big-lines" aria-hidden="true">
+    <span class="bl" data-drift="-1">Let's build</span>
+    <span class="bl" data-drift="1">something</span>
+    <span class="bl" data-drift="-1">amazing.</span>
+  </div>
+  <div class="wrap">
+    <h2 class="sr-only">Contact</h2>
+    <div class="contact-row">
+      <div>
+        <span class="eyebrow"><b>08</b>Have a project in mind?</span>
+        <p style="margin-top:1rem"><a class="mail" href="mailto:dahnreymartc@gmail.com">dahnreymartc@gmail.com</a></p>
+        <p class="lead" style="margin-top:1rem">I'm currently available for freelance projects — websites, WordPress, web systems and social media. I usually reply within 24 hours.</p>
+        <div class="socials" id="socialGrid"></div>
+      </div>
+      <button class="magnet" type="button" data-open="contactModal" data-magnet><span>Send a<br>message ↗</span></button>
+    </div>
+  </div>
+</section>
 </main>
 
-<!--
-    CHATBOT SETUP:
-    1. Get a free Gemini API key (no credit card): https://aistudio.google.com/apikey
-    2. Open chat.php and paste your key into $GEMINI_API_KEY (or set it as an
-       environment variable on your host).
-    3. Upload chat.php to the same folder as this HTML file on your web server.
-    4. That's it — the chat widget below will call chat.php automatically.
--->
-<!-- FLOATING CHAT LAUNCHER -->
-<button class="chat-launcher" id="chatLauncher" onclick="toggleChat()" aria-label="Open chat with Dahn's AI assistant">
-    <svg width="22" height="22" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/></svg>
-</button>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span>© <span id="year">2026</span> Dahn Reymart D. Capiong</span>
+    <span class="verse">“Commit your work to the Lord, and your plans will be established.” — Proverbs 16:3</span>
+    <a href="#home" class="link-u">Back to top ↑</a>
+  </div>
+</footer>
 
-<div class="chatbot-modal" id="chatModal">
-    <div class="chat-header">
-        <div class="chat-header-info">
-            <img src="images/dahn.jpg" class="chat-header-img" alt="Dahn">
-            <div>
-                <h4>Dahn Reymart</h4>
-                <p>● Online</p>
-            </div>
-        </div>
-        <button class="chat-close" onclick="toggleChat()" aria-label="Close chat">✕</button>
-    </div>
-    <div class="chat-messages" id="chatMessages">
-        <div class="msg-bot">
-            <img src="images/dahn.jpg" class="msg-avatar" alt="Dahn">
-            <div class="msg-bubble bubble-bot">Hi there! 👋 Thanks for visiting my website. Feel free to ask me anything about programming, web development, or my experiences in tech!</div>
-        </div>
-    </div>
-    <div class="chat-input-row">
-        <input class="chat-text-input" id="chatInput" type="text" placeholder="Type a message..." onkeypress="if(event.key==='Enter')sendChat()" aria-label="Chat message input">
-        <button class="chat-send-btn" onclick="sendChat()" aria-label="Send message">
-            <svg width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-        </button>
-    </div>
-</div>
+<button class="to-top" id="toTop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg></button>
 
 <!-- PROJECT MODAL -->
-<div class="modal-overlay" id="projectModal" onclick="if(event.target===this)closeModal('projectModal')">
-    <div class="modal-box">
-        <button class="modal-close" onclick="closeModal('projectModal')" aria-label="Close project details">✕</button>
-        <div id="projectModalContent"></div>
+<div class="modal-bg" id="projModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+    <button class="modal-close" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    <button class="pm-hero" id="pmHero" type="button" aria-label="Open full-size screenshot"><img id="pmHeroImg" src="" alt=""><span class="hint">Click to enlarge</span></button>
+    <div class="pm-body">
+      <div class="pm-tag" id="pmTag"></div>
+      <h2 class="pm-title" id="pmTitle"></h2>
+      <p class="pm-desc" id="pmDesc"></p>
+      <div class="pm-tech" id="pmTech"></div>
+      <div id="pmGalleryWrap"><div class="pm-gal-lbl">Screenshots</div><div class="pm-imgs" id="pmImgs"></div></div>
+      <div class="pm-link" id="pmLink"></div>
     </div>
+  </div>
 </div>
 
-<!-- SCHEDULER MODAL -->
-<div class="modal-overlay" id="schedulerModal" onclick="if(event.target===this)closeModal('schedulerModal')">
-    <div class="modal-box">
-        <button class="modal-close" onclick="closeModal('schedulerModal')" aria-label="Close scheduler">✕</button>
-        <h2 class="modal-title">Schedule a Call</h2>
-        <p class="modal-desc">Choose a date and time that works for you, and I'll get back to you to confirm.</p>
-        <form class="scheduler-form" onsubmit="handleScheduler(event)">
-            <div>
-                <label class="form-label">Your Name *</label>
-                <input class="form-input" type="text" required>
-            </div>
-            <div>
-                <label class="form-label">Your Email *</label>
-                <input class="form-input" type="email" required>
-            </div>
-            <div>
-                <label class="form-label">Phone Number</label>
-                <input class="form-input" type="tel">
-            </div>
-            <div class="form-row">
-                <div>
-                    <label class="form-label">Preferred Date *</label>
-                    <input class="form-input" type="date" required>
-                </div>
-                <div>
-                    <label class="form-label">Preferred Time *</label>
-                    <select class="form-select" required>
-                        <option value="">Select time</option>
-                        <option>09:00 AM</option><option>10:00 AM</option>
-                        <option>11:00 AM</option><option>01:00 PM</option>
-                        <option>02:00 PM</option><option>03:00 PM</option>
-                        <option>04:00 PM</option><option>05:00 PM</option>
-                    </select>
-                </div>
-            </div>
-            <div>
-                <label class="form-label">Call Purpose *</label>
-                <select class="form-select" required>
-                    <option value="">Select purpose</option>
-                    <option>Web Development Project</option>
-                    <option>WordPress Website</option>
-                    <option>Social Media Management</option>
-                    <option>General Consultation</option>
-                    <option>Other</option>
-                </select>
-            </div>
-            <div>
-                <label class="form-label">Additional Notes</label>
-                <textarea class="form-input" rows="3" placeholder="Tell me more about your project..."></textarea>
-            </div>
-            <button type="submit" class="btn-primary" style="justify-content:center;">Submit Appointment Request</button>
-        </form>
-    </div>
-</div>
-
-<!-- LIGHTBOX -->
-<style>
-    .lightbox-zoom-wrap{position:relative;width:100%;height:100%;overflow:hidden;display:flex;align-items:center;justify-content:center;touch-action:none;}
-    .lightbox-zoom-wrap img{max-width:100%;max-height:100%;user-select:none;-webkit-user-drag:none;transform-origin:center center;transition:transform 0.12s ease-out;will-change:transform;}
-    .lightbox-zoom-wrap.zoomed img{transition:none;}
-    .lightbox-zoom-wrap.can-drag{cursor:grab;}
-    .lightbox-zoom-wrap.dragging{cursor:grabbing;}
-    .lightbox-zoom-wrap:not(.zoomed) img{cursor:zoom-in;}
-    .lightbox-zoom-controls{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:4px;background:rgba(20,20,24,0.85);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.12);border-radius:999px;padding:6px;z-index:10002;}
-    .lightbox-zoom-controls button{width:34px;height:34px;border-radius:999px;border:none;background:transparent;color:#fff;font-size:16px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background 0.15s;}
-    .lightbox-zoom-controls button:hover{background:rgba(255,255,255,0.15);}
-    .lightbox-zoom-pct{color:#fff;font-size:12px;font-weight:600;min-width:42px;text-align:center;font-variant-numeric:tabular-nums;}
-    .lightbox-zoom-hint{position:fixed;top:20px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,0.55);font-size:11px;letter-spacing:.02em;z-index:10002;pointer-events:none;transition:opacity 0.4s;background:rgba(0,0,0,0.4);padding:4px 12px;border-radius:999px;}
-
-    /* Flagship project card */
-    .project-card-flagship{
-        grid-column: 1 / -1;
-        position: relative;
-    }
-    .project-card-flagship::before{
-        content: "★ Flagship Project";
-        position: absolute;
-        top: 12px;
-        left: 12px;
-        background: var(--accent, #d4af37);
-        color: #111;
-        font-size: 11px;
-        font-weight: 700;
-        letter-spacing: .02em;
-        padding: 4px 10px;
-        border-radius: 999px;
-        z-index: 2;
-    }
-    .project-card-flagship .project-img{
-        height: 260px;
-        object-fit: cover;
-    }
-    @media (max-width:640px){
-        .project-card-flagship .project-img{ height: 180px; }
-    }
-
-    /* Floating chat launcher */
-    .chat-launcher{
-        position: fixed;
-        bottom: 24px;
-        right: 24px;
-        width: 56px;
-        height: 56px;
-        border-radius: 50%;
-        background: var(--accent, #d4af37);
-        color: #111;
-        border: none;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        cursor: pointer;
-        box-shadow: 0 6px 20px rgba(0,0,0,0.25);
-        z-index: 9998;
-        transition: transform 0.15s ease;
-    }
-    .chat-launcher:hover{ transform: scale(1.08); }
-    .chatbot-modal.open ~ .chat-launcher{ display: none; }
-
-    /* --- Responsive containment fix: force the whole image to always fit on screen --- */
-    #lightbox.lightbox-overlay{
-        position:fixed !important;
-        inset:0 !important;
-        width:100vw !important;
-        height:100vh !important;
-        margin:0 !important;
-        background:rgba(8,8,10,0.94);
-        z-index:9999;
-        align-items:center;
-        justify-content:center;
-    }
-    #lightbox.lightbox-overlay.open{ display:flex !important; }
-    #lightbox .lightbox-inner{
-        position:relative !important;
-        width:100% !important;
-        height:100% !important;
-        max-width:100vw !important;
-        max-height:100vh !important;
-        margin:0 !important;
-        padding:70px 90px !important;
-        box-sizing:border-box !important;
-        display:flex !important;
-        align-items:center !important;
-        justify-content:center !important;
-        background:none !important;
-        box-shadow:none !important;
-    }
-    #lightbox .lightbox-zoom-wrap{
-        width:100% !important;
-        height:100% !important;
-        max-width:100% !important;
-        max-height:100% !important;
-    }
-    #lightbox .lightbox-zoom-wrap img{
-        display:block;
-        width:auto !important;
-        height:auto !important;
-        max-width:100% !important;
-        max-height:100% !important;
-        object-fit:contain;
-    }
-    #lightbox .lightbox-close{
-        position:fixed !important;
-        top:18px !important;
-        right:18px !important;
-        left:auto !important;
-        z-index:10003 !important;
-    }
-    #lightbox .lightbox-nav{
-        position:fixed !important;
-        top:50% !important;
-        transform:translateY(-50%) !important;
-        z-index:10003 !important;
-    }
-    #lightbox .lightbox-prev{ left:16px !important; right:auto !important; }
-    #lightbox .lightbox-next{ right:16px !important; left:auto !important; }
-    #lightbox .lightbox-counter{
-        position:fixed !important;
-        top:18px !important;
-        left:50% !important;
-        transform:translateX(-50%) !important;
-        right:auto !important;
-        bottom:auto !important;
-        z-index:10002;
-        color:#fff;
-        font-size:12px;
-        font-weight:600;
-        background:rgba(0,0,0,0.5);
-        padding:5px 14px;
-        border-radius:999px;
-    }
-    @media (max-width:640px){
-        #lightbox .lightbox-inner{ padding:56px 12px 90px !important; }
-        #lightbox .lightbox-close{ top:10px !important; right:10px !important; }
-        #lightbox .lightbox-prev{ left:6px !important; }
-        #lightbox .lightbox-next{ right:6px !important; }
-        .lightbox-zoom-controls{ bottom:12px; }
-        .lightbox-zoom-hint{ top:10px; font-size:10px; }
-    }
-</style>
-<div class="lightbox-overlay" id="lightbox" onclick="if(event.target===this)closeLightbox()">
-    <div class="lightbox-inner">
-        <button class="lightbox-close" onclick="closeLightbox()" aria-label="Close image preview">✕</button>
-        <button class="lightbox-nav lightbox-prev" onclick="lightboxNav(-1)" aria-label="Previous image">&#8249;</button>
-        <div class="lightbox-zoom-wrap" id="lightboxZoomWrap">
-            <img id="lightboxImg" src="" alt="Preview">
-            <div class="lightbox-zoom-hint" id="lightboxHint">Scroll or pinch to zoom · Double-click to reset</div>
+<!-- CONTACT MODAL -->
+<div class="modal-bg" id="contactModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
+    <button class="modal-close" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    <div class="contact-body">
+      <form id="contactForm" novalidate>
+        <h2 id="contactTitle">Let's work <em>together</em></h2>
+        <p class="sub">Tell me about your project — or pick a time for a call — and I'll get back to you within 24 hours.</p>
+        <div class="form-row">
+          <div class="fg"><label for="cName">Your name</label><input type="text" id="cName" name="name" autocomplete="name" placeholder="Juan dela Cruz" required><span class="msg">Please enter your name.</span></div>
+          <div class="fg"><label for="cEmail">Email</label><input type="email" id="cEmail" name="email" autocomplete="email" placeholder="you@example.com" required><span class="msg">Please enter a valid email.</span></div>
         </div>
-        <button class="lightbox-nav lightbox-next" onclick="lightboxNav(1)" aria-label="Next image">&#8250;</button>
-        <div class="lightbox-counter" id="lightboxCounter"></div>
-        <div class="lightbox-zoom-controls">
-            <button onclick="zoomBy(-0.5)" title="Zoom out" aria-label="Zoom out">−</button>
-            <span class="lightbox-zoom-pct" id="lightboxZoomPct">100%</span>
-            <button onclick="zoomBy(0.5)" title="Zoom in" aria-label="Zoom in">+</button>
-            <button onclick="resetZoom()" title="Reset" aria-label="Reset zoom">⤾</button>
-        </div>
+        <div class="fg"><label for="cPurpose">What's it about?</label>
+          <select id="cPurpose" name="purpose" required>
+            <option value="">Choose one…</option>
+            <option>Web Development Project</option>
+            <option>WordPress Website</option>
+            <option>Social Media Management</option>
+            <option>Schedule a call</option>
+            <option>General Consultation</option>
+            <option>Other</option>
+          </select><span class="msg">Please choose a topic.</span></div>
+        <div class="fg"><label for="cMessage">Message</label><textarea id="cMessage" name="message" placeholder="Your project, timeline, budget — or the day and time that works for a call…" required></textarea><span class="msg">Please write a short message.</span></div>
+        <button class="btn btn-solid btn-submit" id="submitBtn" type="submit"><span>Write the email</span> <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h11M8.5 3.5 13 8l-4.5 4.5"/></svg></button>
+        <p class="form-note">Opens a ready-to-send email in Gmail — just press Send.</p>
+      </form>
+      <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
     </div>
+  </div>
 </div>
 
+<!-- VIDEO PLAYER -->
+<div class="vbox" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="vTitle">
+  <button class="lb-btn lb-close" type="button" id="vClose" aria-label="Close video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <div class="vbox-in">
+    <video id="vPlayer" controls playsinline preload="none"></video>
+    <div class="vbox-cap"><span class="p-tag" id="vTag"></span><span class="vbox-title" id="vTitle"></span></div>
+  </div>
+</div>
+
+<!-- IMAGE VIEWER -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <div class="lb-count" id="lbCount"></div>
+  <button class="lb-btn lb-close" type="button" id="lbClose" aria-label="Close viewer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <button class="lb-btn lb-prev" type="button" id="lbPrev" aria-label="Previous image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="15 18 9 12 15 6"/></svg></button>
+  <div class="lb-stage" id="lbStage"><img id="lbImg" src="" alt=""></div>
+  <button class="lb-btn lb-next" type="button" id="lbNext" aria-label="Next image"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 <script>
-    // THEME (persisted across reloads)
-    function applyStoredTheme() {
-        let stored = null;
-        try { stored = window.__themePref || null; } catch (e) {}
-        const html = document.documentElement;
-        const theme = stored || 'dark';
-        html.setAttribute('data-theme', theme);
-        const label = document.getElementById('themeLabel');
-        if (label) label.textContent = theme === 'dark' ? '☀️ Light Mode' : '🌙 Dark Mode';
-    }
-    function toggleTheme() {
-        const html = document.documentElement;
-        const isDark = html.getAttribute('data-theme') === 'dark';
-        const newTheme = isDark ? 'light' : 'dark';
-        html.setAttribute('data-theme', newTheme);
-        window.__themePref = newTheme;
-        document.getElementById('themeLabel').textContent = isDark ? '🌙 Dark Mode' : '☀️ Light Mode';
-    }
-    applyStoredTheme();
+/* ============ EDIT YOUR CONTENT HERE ============ */
+const EMAIL = 'dahnreymartc@gmail.com';
 
-    // NAV ACTIVE
-    document.querySelectorAll('.nav-item').forEach(item => {
-        item.addEventListener('click', function() {
-            document.querySelectorAll('.nav-item').forEach(n => n.classList.remove('active'));
-            this.classList.add('active');
+/* Profile links. Leave '' to hide a link. */
+const SOCIALS = {
+  facebook:'https://www.facebook.com/dahnreymart.dejos',
+  linkedin:'https://www.linkedin.com/in/dahn-reymart-capiong-b7571a317',
+  instagram:'https://www.instagram.com/dahn_reymart',
+  github:'https://github.com/KaWaiIhA'
+};
+
+/* Images live in images/web/ as <key>-<n>.jpg (large) and <key>-<n>-thumb.jpg (card).
+   Image 0 is the cover; `shots` is how many images the project has.
+   A project can instead list its image names in `images` (the first is the cover). */
+const W = 'images/web/';
+const projImages = p => p.images || Array.from({length:p.shots}, (_, n) => `${p.key}-${n}`);
+const PROJECTS = [
+  {key:'ayungon', tag:'Government · WordPress', name:'Ayungon Website', flagship:true,
+   link:'https://alapaap.dict.gov.ph/~fimoxespitas/', linkLabel:'the live site',
+   desc:'Official website of the Municipality of Ayungon on the Government Website Template — About Us (mission & vision, leadership, organizational structure, history, culture), a Transparency portal with procurement, contracts and completed projects, online services and the Citizen\'s Charter, FAQs, GAD Corner, news, an interactive tourism map, live weather and disaster information, job openings and contact.',
+   tech:['WordPress','PHP','HTML','CSS','JavaScript','Leaflet','Open-Meteo API'],
+   /* screenshots of each page of the live site (images/web/gwt-*.jpg); the first is the cover */
+   images:['gwt-home','gwt-about-us','gwt-mission-and-vision','gwt-leadership','gwt-organizational-structure','gwt-history','gwt-culture-and-tradition',
+           'gwt-transparency','gwt-procurement-and-bidding','gwt-contracts-and-awards','gwt-completed-projects','gwt-services','gwt-citizen-charter',
+           'gwt-faqs-and-help-center','gwt-gad-corner','gwt-news-and-updates','gwt-tourism','gwt-tourism-2','gwt-disaster-and-emergency',
+           'gwt-disaster-and-emergency-2','gwt-careers-and-job-openings','gwt-contact-us']},
+  {key:'first-aid', shots:11, tag:'Web App', name:'First Aid Knowledge Base',
+   desc:'Basic first aid knowledge focused on safety, response, and proper handling of common situations.',
+   tech:['PHP','HTML','CSS','JavaScript','Tailwind CSS','WAMPSERVER']},
+  {key:'jetjairo', shots:4, tag:'Booking System', name:'JETJAIRO Booking System',
+   desc:'A simple and efficient booking system designed for fast scheduling and accurate records.',
+   tech:['PHP','HTML','CSS','JavaScript','Tailwind CSS','WAMPSERVER']},
+  {key:'pharmacy', shots:7, tag:'Inventory', name:'Pharmacy Inventory',
+   desc:'Systematic monitoring of medicines, supplies, and expiration dates for proper stock control.',
+   tech:['PHP','HTML','CSS','JavaScript','Tailwind CSS','WAMPSERVER']},
+  {key:'furniture', shots:11, tag:'Inventory', name:'Furniture Inventory',
+   desc:'Manage furniture inventory efficiently — track stock and organize items for smooth warehouse operations.',
+   tech:['PHP','HTML','CSS','JavaScript','Tailwind CSS','WAMPSERVER']},
+  {key:'session', shots:6, tag:'School Website', name:'School Super Session',
+   desc:'A school services website showcasing the beauty of the school environment.',
+   tech:['PHP','HTML','CSS','JavaScript','Tailwind CSS','WAMPSERVER']},
+  {key:'taste', shots:5, tag:'Restaurant', name:'Taste Like It Restaurant',
+   link:'https://genirikainventori.kesug.com/app/index.php', linkLabel:'the live site',
+   desc:'An online ordering restaurant platform with an authentic menu.',
+   tech:['PHP','HTML','CSS','JavaScript','Tailwind CSS','WAMPSERVER']}
+];
+const LIVE = [
+  {name:'Ayungon HRMS', desc:'Human Resource Management System built with Laravel for the Municipality of Ayungon.', url:'https://ayungonhrms.kesug.com/?i=1', label:'ayungonhrms.kesug.com'},
+  {name:'Ayungon Tourist Spots', desc:'Tourist spots of Ayungon and their history.', url:'https://kawaiiha.github.io/Ayungon-Tourist-spot/app/index.html', label:'kawaiiha.github.io'},
+  {name:'Super Session Holiday Camp', desc:'A kids activity site for school holiday fun with games and challenges.', url:'https://holidaycamp.infinityfreeapp.com', label:'holidaycamp.infinityfreeapp.com'},
+  {name:'Mount Dharm', desc:'In the Land of Balsamer — an introduction to the region with visual stories.', url:'https://jabaldurm.lovable.app', label:'jabaldurm.lovable.app'},
+  {name:'TasteLike It Restaurant', desc:'Online ordering restaurant platform.', url:'https://genirikainventori.kesug.com/app/index.php', label:'genirikainventori.kesug.com'},
+  {name:'FManila Fashion', desc:'Online fashion store.', url:'https://kawaiiha.github.io/Manila-fashion_shopify/app/', label:'kawaiiha.github.io'}
+];
+const DESIGNS = [
+  {n:1,  cat:'Presentations', name:'Educational Tour Portfolio Cover'},
+  {n:2,  cat:'Presentations', name:'Marketing Plan — Anjo World Theme Park'},
+  {n:11, cat:'Infographics',  name:'Digital Marketing Services Infographic'},
+  {n:7,  cat:'Social Media',  name:'Authentic Italian Pizza Menu'},
+  {n:10, cat:'Social Media',  name:'Delicious Pizza Promo'},
+  {n:5,  cat:'Social Media',  name:'Burger Sale Ad'},
+  {n:8,  cat:'Social Media',  name:'Social Media Marketing Services Ad'},
+  {n:13, cat:'Infographics',  name:'The Story of Coffee'},
+  {n:6,  cat:'Social Media',  name:'Modern House for Sale'},
+  {n:9,  cat:'Social Media',  name:'House for Sale Flyer'},
+  {n:12, cat:'Social Media',  name:'Headphone Product Ad'},
+  {n:3,  cat:'Posters & Print', name:'Branch Assembly Program Poster'},
+  {n:4,  cat:'Posters & Print', name:'Ayungon Alpha Boxing Team Jersey'}
+];
+/* Videos live in videos/<slug>.mp4 with a cover at images/web/video-<slug>.jpg. The first one is shown big. */
+const VIDEOS = [
+  {slug:'ayungon-tourism', tag:'Tourism · Promo', name:'Ayungon Tourism Promo', dur:'2:56',
+   desc:'A promo for the Municipality of Ayungon — its festivals, waterfalls and the places that make the town worth visiting.'},
+  {slug:'ayungon-hrms-promo', tag:'System promo', name:'Ayungon HRMS', dur:'1:04',
+   desc:'Promo for the Human Resource Management System — every employee and their 201 file in one secure place.'},
+  {slug:'office-logbook', tag:'Launch promo', name:'Office Logbook', dur:'0:48',
+   desc:'Launch video for a tap-your-name daily time record for the Municipal HRMO — employees, GIP interns and OJT trainees, with DTRs ready to print.'},
+  {slug:'fueltrack-demo', tag:'System demo · No sound', name:'Ayungon FuelTrack', dur:'2:35',
+   desc:'Walkthrough of a fuel ticket system: drivers, vehicles, gasoline requests and printable gasoline slips.'},
+  {slug:'dr-care-rewards', tag:'Product promo', name:'Dr Care Pharmacy Rewards', dur:'1:31',
+   desc:'Promo for a pharmacy loyalty and reward card system.'},
+  {slug:'daily-discipline', tag:'App promo', name:'Daily Discipline', dur:'0:50',
+   desc:'Promo for a planner and study app — plan the week and master your studies.'}
+];
+const CERTS = [
+  {name:'Social Engineering Webinar', org:'Cybersecurity Awareness Training', icon:'lock'},
+  {name:'Cybersecurity Introduction', org:'Information Security Fundamentals', icon:'shield'},
+  {name:'Web Content Management on Government Web Template', org:'Government Digital Services Training', icon:'web'}
+];
+/* ================================================ */
+
+/* thumbnail sizes so the grid doesn't jump while images load */
+const CANVA_SIZES = {1:[720,398],2:[720,400],3:[720,921],4:[720,1017],5:[720,978],6:[720,599],7:[720,677],8:[720,679],9:[720,900],10:[720,900],11:[720,810],12:[720,908],13:[660,2000]};
+
+const $ = (s, r=document) => r.querySelector(s);
+const $$ = (s, r=document) => [...r.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ARROW = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h11M8.5 3.5 13 8l-4.5 4.5"/></svg>';
+const pad2 = n => String(n).padStart(2, '0');
+const MOTION = document.documentElement.classList.contains('motion');
+
+/* ---------- theme ---------- */
+const themeBtn = $('#themeBtn');
+function setTheme(t, save){
+  document.documentElement.dataset.theme = t;
+  themeBtn.setAttribute('aria-label', t === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+  if (save) try { localStorage.setItem('theme', t); } catch(e){}
+}
+setTheme(document.documentElement.dataset.theme, false);
+themeBtn.addEventListener('click', () => setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark', true));
+
+/* ---------- mobile menu ---------- */
+const menuBtn = $('#menuBtn');
+function setMenu(open){
+  document.documentElement.classList.toggle('menu-open', open);
+  menuBtn.setAttribute('aria-expanded', open);
+  menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  document.body.style.overflow = open ? 'hidden' : '';
+  if (open && window.gsap && MOTION) gsap.fromTo('#menu a', {yPercent:120, opacity:0}, {yPercent:0, opacity:1, stagger:.06, duration:.8, ease:'expo.out', delay:.2});
+}
+menuBtn.addEventListener('click', () => setMenu(!document.documentElement.classList.contains('menu-open')));
+$$('#menu a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+
+/* ---------- projects (horizontal track) ---------- */
+$('#projCount').textContent = `(${pad2(PROJECTS.length)})`;
+const track = $('#workTrack');
+PROJECTS.forEach((p, i) => {
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'p-card'; b.dataset.cursor = 'View';
+  b.setAttribute('aria-label', `Open project: ${p.name}`);
+  const imgs = projImages(p);
+  b.innerHTML = `
+    <div class="p-media">
+      <img src="${W}${imgs[0]}-thumb.jpg" alt="" loading="lazy" decoding="async" width="960" height="600">
+      ${imgs.length > 1 ? `<span class="p-shots">${imgs.length} ${p.images ? 'pages' : 'screenshots'}</span>` : ''}
+      ${p.flagship ? '<span class="p-flag">★ Flagship</span>' : ''}
+      <span class="p-num">${pad2(i + 1)}</span>
+    </div>
+    <div class="p-info">
+      <div><div class="p-tag">${esc(p.tag)}</div><div class="p-name">${esc(p.name)}</div><p class="p-desc">${esc(p.desc)}</p></div>
+      <div class="p-tech">${p.tech.slice(0, 4).map(t => `<span class="pill-sm">${esc(t)}</span>`).join('')}</div>
+    </div>`;
+  b.addEventListener('click', () => openProject(i, b));
+  track.appendChild(b);
+});
+const endCard = document.createElement('div');
+endCard.className = 'work-end';
+endCard.innerHTML = `<h3 class="h-lg">Have a <em>project</em> like these?</h3><div><button class="btn btn-solid" type="button" data-open="contactModal">Let's build it ${ARROW}</button></div>`;
+track.appendChild(endCard);
+
+function openProject(i, opener){
+  const p = PROJECTS[i];
+  const images = projImages(p);
+  $('#pmTag').textContent = p.tag;
+  $('#pmTitle').textContent = p.name;
+  $('#pmDesc').textContent = p.desc;
+  const hi = $('#pmHeroImg');
+  hi.src = `${W}${images[0]}${p.images ? '-thumb' : ''}.jpg`; hi.alt = `${p.name} screenshot`;
+  $('#pmHero').onclick = () => openLightbox(images, 0, p.name);
+  $('#pmTech').innerHTML = p.tech.map(t => `<span class="pill-sm">${esc(t)}</span>`).join('');
+  const si = $('#pmImgs'); si.innerHTML = '';
+  images.slice(1).forEach((src, n) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'pm-sub';
+    b.setAttribute('aria-label', `Open screenshot ${n + 2} of ${images.length}`);
+    b.innerHTML = `<img src="${W}${src}-thumb.jpg" alt="" loading="lazy">`;
+    b.addEventListener('click', () => openLightbox(images, n + 1, p.name));
+    si.appendChild(b);
+  });
+  $('#pmGalleryWrap').hidden = images.length < 2;
+  $('#pmLink').innerHTML = p.link ? `<a class="btn btn-solid btn-sm" href="${esc(p.link)}" target="_blank" rel="noopener">Visit ${esc(p.linkLabel || 'site')} ${ARROW}</a>` : '';
+  openModal('projModal', opener);
+}
+
+/* ---------- live sites ---------- */
+$('#liveList').innerHTML = LIVE.map((l, i) => `
+  <a class="live-row" href="${esc(l.url)}" target="_blank" rel="noopener" data-reveal data-cursor="Open">
+    <span class="live-num">${pad2(i + 1)}</span>
+    <span class="live-main"><span class="live-name">${esc(l.name)}</span><span class="live-desc" style="display:block">${esc(l.desc)}</span></span>
+    <span class="live-url">${esc(l.label)}</span>
+    <span class="live-arrow" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M2 8h11M8.5 3.5 13 8l-4.5 4.5"/></svg></span>
+  </a>`).join('');
+
+/* ---------- creative work ---------- */
+const dGrid = $('#designGrid'), dFilters = $('#dFilters');
+DESIGNS.forEach(d => {
+  const b = document.createElement('button');
+  const sz = CANVA_SIZES[d.n];
+  b.type = 'button'; b.className = 'design-card'; b.dataset.cat = d.cat; b.dataset.n = d.n; b.dataset.cursor = 'Zoom';
+  b.setAttribute('aria-label', `View ${d.name}`);
+  b.innerHTML = `<img src="${W}canva-${d.n}-thumb.jpg" alt="" loading="lazy" decoding="async" width="${sz[0]}" height="${sz[1]}">
+    <div class="d-cap"><div class="d-cat">${esc(d.cat)}</div><div class="d-name">${esc(d.name)}</div></div>`;
+  b.addEventListener('click', () => {
+    const visible = DESIGNS.filter(x => !$(`.design-card[data-n="${x.n}"]`).classList.contains('hide'));
+    openLightbox(visible.map(x => 'canva-' + x.n), visible.indexOf(d), 'Creative work');
+  });
+  dGrid.appendChild(b);
+});
+['All', ...new Set(DESIGNS.map(d => d.cat))].forEach(t => {
+  const f = document.createElement('button');
+  f.type = 'button'; f.className = 'filter'; f.textContent = t;
+  f.setAttribute('aria-pressed', t === 'All');
+  f.addEventListener('click', () => {
+    $$('.filter', dFilters).forEach(x => x.setAttribute('aria-pressed', x === f));
+    $$('.design-card').forEach(c => c.classList.toggle('hide', t !== 'All' && c.dataset.cat !== t));
+    if (window.ScrollTrigger) ScrollTrigger.refresh();
+  });
+  dFilters.appendChild(f);
+});
+
+/* ---------- video work ---------- */
+const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L7.5 3.64A1 1 0 0 0 6 4.5z"/></svg>';
+$('#vidCount').textContent = `(${pad2(VIDEOS.length)})`;
+function videoCard(v, i, big){
+  const b = document.createElement('button');
+  b.type = 'button'; b.className = 'v-card' + (big ? ' v-feature' : ''); b.dataset.cursor = 'Play'; b.dataset.reveal = '';
+  b.setAttribute('aria-label', `Play video: ${v.name} (${v.dur})`);
+  b.innerHTML = `
+    <div class="v-media">
+      <img src="${W}video-${v.slug}.jpg" alt="" loading="lazy" decoding="async" width="1280" height="720">
+      <span class="v-dur">${esc(v.dur)}</span>
+      <span class="v-play" aria-hidden="true">${PLAY}</span>
+      ${big ? `<div class="v-over"><div class="p-tag">${esc(v.tag)}</div><div class="v-big">${esc(v.name)}</div><p>${esc(v.desc)}</p></div>` : ''}
+    </div>
+    ${big ? '' : `<div class="v-info"><div class="p-tag">${esc(v.tag)}</div><div class="p-name">${esc(v.name)}</div><p class="p-desc">${esc(v.desc)}</p></div>`}`;
+  b.addEventListener('click', () => openVideo(i, b));
+  return b;
+}
+$('#videoFeature').appendChild(videoCard(VIDEOS[0], 0, true));
+VIDEOS.slice(1).forEach((v, n) => $('#videoGrid').appendChild(videoCard(v, n + 1, false)));
+const vEnd = document.createElement('div');
+vEnd.className = 'v-end'; vEnd.dataset.reveal = '';
+vEnd.innerHTML = `<h3 class="h-lg">Need a <em>promo video</em> for your system?</h3><div><button class="btn btn-solid btn-sm" type="button" data-open="contactModal">Let's make one ${ARROW}</button></div>`;
+$('#videoGrid').appendChild(vEnd);
+
+const vPlayer = $('#vPlayer');
+function openVideo(i, opener){
+  const v = VIDEOS[i];
+  $('#vTag').textContent = v.tag;
+  $('#vTitle').textContent = v.name;
+  vPlayer.poster = `${W}video-${v.slug}.jpg`;
+  vPlayer.src = `videos/${v.slug}.mp4`;
+  openModal('videoModal', opener);
+  vPlayer.play().catch(() => {});   /* if the browser blocks autoplay, the controls are there */
+}
+function stopVideo(){ vPlayer.pause(); vPlayer.removeAttribute('src'); vPlayer.load(); }
+$('#vClose').addEventListener('click', () => closeTop());
+$('#videoModal').addEventListener('click', e => { if (e.target.id === 'videoModal') closeTop(); });
+
+/* ---------- certificates ---------- */
+const CERT_ICONS = {
+  lock:'<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+  shield:'<path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/>',
+  web:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>'
+};
+$('#certGrid').innerHTML = CERTS.map((c, i) => `
+  <div class="cert" data-reveal>
+    <div class="cert-top"><i>${pad2(i + 1)}</i><span class="cert-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${CERT_ICONS[c.icon]}</svg></span></div>
+    <div><div class="cert-name">${esc(c.name)}</div><div class="cert-org">${esc(c.org)}</div></div>
+  </div>`).join('');
+
+/* ---------- rotating role word ---------- */
+(function(){
+  const words = $$('#rotator span'); let k = 0;
+  if (!MOTION || words.length < 2) return;
+  setInterval(() => {
+    const cur = words[k]; k = (k + 1) % words.length; const nxt = words[k];
+    cur.classList.remove('on'); cur.classList.add('out');
+    nxt.classList.remove('out'); nxt.classList.add('on');
+    setTimeout(() => cur.classList.remove('out'), 850);
+  }, 2400);
+})();
+
+/* ---------- modals (focus-trapped) ---------- */
+const stack = [];
+const FOCUSABLE = 'a[href],button:not([disabled]),input,textarea,select,[tabindex]:not([tabindex="-1"])';
+function openModal(id, opener){
+  const m = document.getElementById(id);
+  if (m.classList.contains('open')) return;
+  m.classList.add('open');
+  stack.push({el:m, opener: opener || document.activeElement});
+  document.body.style.overflow = 'hidden';
+  const box = $('.modal', m); if (box) box.scrollTop = 0;
+  const first = id === 'contactModal' && $('#contactForm').style.display !== 'none' ? $('#cName') : $(FOCUSABLE, m);
+  setTimeout(() => first && first.focus(), 30);
+}
+function closeTop(){
+  const top = stack.pop(); if (!top) return;
+  top.el.classList.remove('open');
+  if (top.el.id === 'videoModal') stopVideo();
+  if (!stack.length) document.body.style.overflow = '';
+  if (top.opener && top.opener.focus) top.opener.focus({preventScroll:true});
+}
+document.addEventListener('click', e => {
+  const o = e.target.closest('[data-open]');
+  if (o) {
+    if (o.dataset.purpose) $('#cPurpose').value = o.dataset.purpose;
+    openModal(o.dataset.open, o);
+  }
+  if (e.target.closest('[data-close]')) closeTop();
+});
+$$('.modal-bg').forEach(bg => bg.addEventListener('click', e => { if (e.target === bg) closeTop(); }));
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && document.documentElement.classList.contains('menu-open')) { setMenu(false); return; }
+  const top = stack[stack.length - 1]; if (!top) return;
+  if (e.key === 'Escape') { e.preventDefault(); closeTop(); return; }
+  if (top.el.id === 'lightbox') { if (e.key === 'ArrowRight') lbStep(1); if (e.key === 'ArrowLeft') lbStep(-1); }
+  if (e.key === 'Tab') {
+    const f = $$(FOCUSABLE, top.el).filter(x => x.offsetParent !== null);
+    if (!f.length) return;
+    if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
+    else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
+  }
+});
+
+/* ---------- image viewer ---------- */
+let lb = {list:[], i:0, name:''};
+const lbImg = $('#lbImg'), lbStage = $('#lbStage');
+function openLightbox(list, i, name){ lb = {list, i, name}; showLb(); openModal('lightbox'); }
+function showLb(){
+  lbStage.classList.add('fit');
+  lbImg.src = `${W}${lb.list[lb.i]}.jpg`;
+  lbImg.alt = `${lb.name} — image ${lb.i + 1}`;
+  lbStage.scrollTop = 0;
+  $('#lbCount').textContent = lb.list.length > 1 ? `${lb.i + 1} / ${lb.list.length}` : '';
+  $('#lbPrev').hidden = $('#lbNext').hidden = lb.list.length < 2;
+}
+/* tall full-page screenshots scroll instead of shrinking to a sliver */
+lbImg.addEventListener('load', () => lbStage.classList.toggle('fit', lbImg.naturalHeight / lbImg.naturalWidth < 1.4));
+function lbStep(d){ lb.i = (lb.i + d + lb.list.length) % lb.list.length; showLb(); }
+$('#lbPrev').addEventListener('click', () => lbStep(-1));
+$('#lbNext').addEventListener('click', () => lbStep(1));
+$('#lbClose').addEventListener('click', closeTop);
+$('#lightbox').addEventListener('click', e => { if (e.target.id === 'lightbox' || e.target.id === 'lbStage') closeTop(); });
+
+/* ---------- socials ---------- */
+const ICONS = {
+  email:'<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>',
+  facebook:'<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>',
+  github:'<path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.2 4.2 0 00-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 00-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 00-.1 3.2A4.6 4.6 0 004 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/>',
+  instagram:'<rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>',
+  linkedin:'<path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/>'
+};
+const LABELS = {email:'Email',facebook:'Facebook',github:'GitHub',instagram:'Instagram',linkedin:'LinkedIn'};
+const links = [['email', 'mailto:' + EMAIL], ...Object.entries(SOCIALS).filter(([, u]) => u)];
+$('#socialGrid').innerHTML = links.map(([k, u]) =>
+  `<a class="social" href="${esc(u)}" ${k === 'email' ? '' : 'target="_blank" rel="noopener"'}><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">${ICONS[k]}</svg>${LABELS[k]}</a>`).join('');
+
+/* ---------- contact form: opens a ready-to-send Gmail draft (no server needed on GitHub Pages) ---------- */
+const form = $('#contactForm'), statusBox = $('#formStatus');
+const checks = {cName: v => v.length > 1, cEmail: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v), cPurpose: v => v.length > 0, cMessage: v => v.length > 4};
+Object.keys(checks).forEach(id => $('#' + id).addEventListener('input', e => e.target.parentElement.classList.remove('err')));
+form.addEventListener('submit', e => {
+  e.preventDefault();
+  let firstBad = null;
+  for (const [id, ok] of Object.entries(checks)) {
+    const el = $('#' + id), good = ok(el.value.trim());
+    el.parentElement.classList.toggle('err', !good);
+    el.setAttribute('aria-invalid', !good);
+    if (!good && !firstBad) firstBad = el;
+  }
+  if (firstBad) { firstBad.focus(); return; }
+  const d = Object.fromEntries(new FormData(form));
+  const subject = `Portfolio: ${d.purpose} — ${d.name}`;
+  const body = `Name: ${d.name}\nEmail: ${d.email}\nTopic: ${d.purpose}\n\n${d.message}`;
+  const gmail = `https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  const mailto = `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  window.open(gmail, '_blank', 'noopener');
+  form.style.display = 'none';
+  statusBox.style.display = 'block';
+  statusBox.innerHTML = `<div class="ico">✦</div><h3>Almost there</h3><p>Your message is ready in Gmail — just press <b>Send</b>. Don't use Gmail? <a href="${mailto}">Open it in your email app</a> instead.</p><p style="margin-top:1.2rem"><button class="btn btn-line btn-sm" type="button" id="againBtn">Write another</button></p>`;
+  $('#againBtn').addEventListener('click', () => { form.reset(); statusBox.style.display = 'none'; form.style.display = ''; $('#cName').focus(); });
+});
+
+/* ---------- header, progress, active link, back-to-top ---------- */
+const header = $('#top'), prog = $('#progress'), toTop = $('#toTop');
+let lastY = scrollY, ticking = false;
+function onScroll(){
+  const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+  prog.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+  header.classList.toggle('solid', y > 40);
+  header.classList.toggle('hide', y > 400 && y > lastY && !document.documentElement.classList.contains('menu-open'));
+  toTop.classList.toggle('visible', y > 700);
+  lastY = y; ticking = false;
+}
+addEventListener('scroll', () => { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, {passive:true});
+onScroll();
+toTop.addEventListener('click', () => scrollTo({top:0, behavior:'smooth'}));
+const spy = new IntersectionObserver(entries => entries.forEach(e => {
+  if (!e.isIntersecting) return;
+  $$('.nav a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id));
+}), {rootMargin:'-45% 0px -50% 0px'});
+$$('main section[id]').forEach(s => spy.observe(s));
+$('#year').textContent = new Date().getFullYear();
+
+/* ---------- custom cursor + magnetic button (mouse only) ---------- */
+(function(){
+  if (!MOTION || !matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  const dot = $('.cursor'), ring = $('.cursor-ring'), label = $('span', ring);
+  let x = innerWidth / 2, y = innerHeight / 2, rx = x, ry = y;
+  addEventListener('mousemove', e => { x = e.clientX; y = e.clientY; document.documentElement.classList.add('has-cursor'); }, {passive:true});
+  document.addEventListener('mouseleave', () => document.documentElement.classList.remove('has-cursor'));
+  (function loop(){
+    rx += (x - rx) * .18; ry += (y - ry) * .18;
+    dot.style.transform = `translate(${x}px,${y}px)`;
+    ring.style.transform = `translate(${rx}px,${ry}px)`;
+    requestAnimationFrame(loop);
+  })();
+  document.addEventListener('mouseover', e => {
+    const t = e.target.closest('[data-cursor]');
+    ring.classList.toggle('big', !!t);
+    if (t) label.textContent = t.dataset.cursor;
+  });
+  $$('[data-magnet]').forEach(m => {
+    m.addEventListener('mousemove', e => {
+      const r = m.getBoundingClientRect();
+      m.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .3}px,${(e.clientY - r.top - r.height / 2) * .3}px)`;
+    });
+    m.addEventListener('mouseleave', () => { m.style.transform = ''; });
+  });
+})();
+
+/* ---------- cinematic motion (GSAP). Without it, or with reduced motion, everything is simply shown. ---------- */
+function splitWords(el){
+  /* wrap each word in a mask so it can rise into view; keeps <em> styling */
+  const walk = node => {
+    [...node.childNodes].forEach(n => {
+      if (n.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        n.textContent.split(/(\s+)/).forEach(part => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
+          const m = document.createElement('span'); m.className = 'w-mask';
+          const w = document.createElement('span'); w.className = 'w-in'; w.textContent = part;
+          m.appendChild(w); frag.appendChild(m);
         });
+        n.replaceWith(frag);
+      } else if (n.nodeType === 1 && !n.classList.contains('count')) walk(n);
     });
+  };
+  walk(el);
+  return $$('.w-in', el);
+}
 
-    function toggleChat() {
-        document.getElementById('chatModal').classList.toggle('open');
-    }
+function cinema(){
+  if (!MOTION || !window.gsap || !window.ScrollTrigger) return false;
+  gsap.registerPlugin(ScrollTrigger);
+  gsap.ticker.lagSmoothing(0);
+  const mm = gsap.matchMedia();
 
-    // ===== CHATBOT (Google Gemini free API, via PHP backend) =====
-    // The browser talks to chat.php on your own server. chat.php holds your
-    // Gemini API key and forwards the request — the key is never exposed to
-    // page source. Upload chat.php next to this HTML file on your host.
-    const CHAT_API_ENDPOINT = 'chat.php';
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  if (!location.hash) scrollTo(0, 0);
+  /* intro: violet curtain with a counter (once per visit), then the name rises */
+  const firstVisit = (() => { try { const seen = sessionStorage.getItem('intro'); sessionStorage.setItem('intro', '1'); return !seen; } catch(e) { return true; } })() && !location.hash;
+  const intro = gsap.timeline({defaults:{ease:'expo.out'}});
+  let loader = null;
+  if (firstVisit) {
+    loader = document.createElement('div');
+    loader.className = 'loader';
+    loader.innerHTML = '<div class="loader-name">Dahn<br>Capiong</div><div class="loader-num">0</div>';
+    document.body.appendChild(loader);
+    const num = $('.loader-num', loader), cnt = {v:0};
+    intro.from($('.loader-name', loader), {yPercent:100, opacity:0, duration:.7})
+         .to(cnt, {v:100, duration:.85, ease:'power2.inOut', onUpdate:() => num.textContent = Math.round(cnt.v)}, 0)
+         .to(loader, {clipPath:'inset(0 0 100% 0)', duration:.9, ease:'expo.inOut'}, '+=.05');
+  }
+  intro.fromTo('[data-giant]', {clipPath:'inset(100% 0 0 0)', y:120}, {clipPath:'inset(0% 0 0 0)', y:0, duration:1.5}, firstVisit ? '-=.5' : 0)
+       .from('[data-portrait] > *', {scale:.6, opacity:0, duration:1.5, stagger:.08}, '<.1')
+       .from('[data-hero-copy]', {y:40, opacity:0, duration:1.2, stagger:.12}, '<.35')
+       .from('.hero-meta, .scroll-cue', {opacity:0, duration:1}, '<')
+       .add(() => loader && loader.remove());
 
-    let chatHistory = [];
+  /* hero camera: giant word drifts up, portrait rises and tilts as you leave */
+  gsap.to('[data-giant]', {yPercent:-22, ease:'none', scrollTrigger:{trigger:'#home', start:'top top', end:'bottom top', scrub:true}});
+  /* blade: a streak slices the name, then the two halves slide apart */
+  const slash = gsap.timeline({scrollTrigger:{trigger:'#home', start:'top top', end:'+=32%', scrub:.5}});
+  slash.to('.blade line', {attr:{x2:103, y2:10.2}, duration:.28, ease:'power3.in'})
+       .to('.g-top', {xPercent:-6, yPercent:-24, rotate:-4, duration:.72, ease:'power3.out'}, .26)
+       .to('.g-bot', {xPercent:6, yPercent:20, rotate:3, duration:.72, ease:'power3.out'}, .26)
+       .to('.blade', {opacity:0, duration:.3}, .5);
+  gsap.to('[data-portrait]', {yPercent:-18, rotate:-4, scale:.92, ease:'none', scrollTrigger:{trigger:'#home', start:'top top', end:'bottom top', scrub:true}});
 
-    function appendMessage(role, text) {
-        const container = document.getElementById('chatMessages');
-        const wrap = document.createElement('div');
-        wrap.className = role === 'user' ? 'msg-user' : 'msg-bot';
-        if (role === 'bot') {
-            wrap.innerHTML = `<img src="images/dahn.jpg" class="msg-avatar" alt="Dahn"><div class="msg-bubble bubble-bot"></div>`;
-            wrap.querySelector('.bubble-bot').textContent = text;
-        } else {
-            wrap.innerHTML = `<div class="msg-bubble bubble-user"></div>`;
-            wrap.querySelector('.bubble-user').textContent = text;
-        }
-        container.appendChild(wrap);
-        container.scrollTop = container.scrollHeight;
-        return wrap;
-    }
+  /* marquee: always moving, speeds up and skews with scroll velocity */
+  const mq = $('#marquee'); let mx = 0, boost = 0;
+  gsap.ticker.add(() => {
+    const half = mq.scrollWidth / 2;
+    mx -= .6 + boost; boost *= .92;
+    if (mx <= -half) mx += half; if (mx > 0) mx -= half;
+    gsap.set(mq, {x:mx});
+  });
+  ScrollTrigger.create({onUpdate:self => { boost = Math.min(18, Math.abs(self.getVelocity()) / 220); gsap.to(mq, {skewX:gsap.utils.clamp(-8, 8, self.getVelocity() / -300), duration:.4, overwrite:true}); }});
 
-    async function sendChat() {
-        const input = document.getElementById('chatInput');
-        const text = input.value.trim();
-        if (!text) return;
+  /* split headings rise word by word */
+  $$('[data-split]').forEach(el => {
+    gsap.from(splitWords(el), {yPercent:115, rotate:3, duration:1.2, ease:'expo.out', stagger:.07, scrollTrigger:{trigger:el, start:'top 85%'}});
+  });
+  /* statement lights up word by word as you scroll */
+  const sw = splitWords($('#statement')); sw.forEach(w => w.classList.add('sw'));
+  gsap.to(sw, {opacity:1, stagger:.1, ease:'none', scrollTrigger:{trigger:'#statement', start:'top 80%', end:'bottom 40%', scrub:true}});
+  /* gentle fade-up for paragraphs, rows, timeline items */
+  $$('[data-reveal]').forEach(el => gsap.from(el, {y:40, opacity:0, duration:1.1, ease:'expo.out', scrollTrigger:{trigger:el, start:'top 88%'}}));
+  /* about photo: curtain reveal + parallax inside the frame */
+  $$('[data-clip]').forEach(el => gsap.from(el, {clipPath:'inset(100% 0 0 0)', duration:1.6, ease:'expo.inOut', scrollTrigger:{trigger:el, start:'top 80%'}}));
+  $$('[data-parallax]').forEach(img => gsap.fromTo(img, {yPercent:-8}, {yPercent:6, ease:'none', scrollTrigger:{trigger:img.parentElement, scrub:true}}));
+  /* counters */
+  $$('[data-count]').forEach(el => {
+    const o = {v:0}, end = +el.dataset.count;
+    gsap.to(o, {v:end, duration:1.6, ease:'power3.out', onUpdate:() => el.textContent = Math.round(o.v), scrollTrigger:{trigger:el, start:'top 90%'}});
+  });
+  /* timeline lines draw themselves */
+  $$('.tl-line i').forEach(l => gsap.to(l, {scaleY:1, ease:'none', scrollTrigger:{trigger:l.parentElement, start:'top 75%', end:'bottom 60%', scrub:true}}));
+  /* design cards rise in with a slight clip */
+  ScrollTrigger.batch('.design-card', {start:'top 92%', onEnter:b => gsap.from(b, {y:80, opacity:0, clipPath:'inset(18% 0 0 0 round 18px)', duration:1.2, ease:'expo.out', stagger:.08})});
+  /* contact lines slide past each other */
+  $$('[data-drift]').forEach(l => gsap.fromTo(l, {xPercent:l.dataset.drift * -14}, {xPercent:0, ease:'none', scrollTrigger:{trigger:'#contact', start:'top bottom', end:'bottom bottom', scrub:true}}));
+  /* scenes: in light mode the page fades to night for Work and Contact */
+  const activeScenes = new Set();
+  $$('[data-scene="dark"]').forEach(s => ScrollTrigger.create({trigger:s, start:'top 55%', end:'bottom 45%',
+    onToggle:self => { self.isActive ? activeScenes.add(s) : activeScenes.delete(s); document.documentElement.classList.toggle('scene-dark', activeScenes.size > 0); }}));
 
-        appendMessage('user', text);
-        chatHistory.push({ role: 'user', content: text });
-        input.value = '';
+  /* work: pinned horizontal "camera pan" on wide screens */
+  mm.add('(min-width: 901px)', () => {
+    const tr = $('#workTrack');
+    const dist = () => tr.scrollWidth - innerWidth + parseFloat(getComputedStyle(tr).paddingLeft);
+    const pan = gsap.to(tr, {x:() => -dist(), ease:'none', scrollTrigger:{trigger:'#workPin', start:'center center', end:() => '+=' + dist(), pin:true, scrub:1, invalidateOnRefresh:true, anticipatePin:1, refreshPriority:1}});
+    $$('.p-media img', tr).forEach(img => gsap.fromTo(img, {xPercent:-6}, {xPercent:6, ease:'none', scrollTrigger:{trigger:img, containerAnimation:pan, start:'left right', end:'right left', scrub:true}}));
+  });
+  mm.add('(max-width: 900px)', () => {
+    ScrollTrigger.batch('.p-card', {start:'top 90%', onEnter:b => gsap.from(b, {y:70, opacity:0, duration:1.1, ease:'expo.out', stagger:.08})});
+  });
 
-        const typingBubble = appendMessage('bot', '...');
-
-        try {
-            const response = await fetch(CHAT_API_ENDPOINT, {
-                method: 'POST',
-                headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ messages: chatHistory })
-            });
-
-            if (!response.ok) throw new Error('Chat request failed: ' + response.status);
-
-            const data = await response.json();
-            const replyText = (data.content || [])
-                .filter(block => block.type === 'text')
-                .map(block => block.text)
-                .join('\n') || "Sorry, I couldn't generate a response.";
-
-            typingBubble.querySelector('.bubble-bot').textContent = replyText;
-            chatHistory.push({ role: 'assistant', content: replyText });
-        } catch (err) {
-            console.error('Chat error:', err);
-            typingBubble.querySelector('.bubble-bot').textContent =
-                "Sorry, I'm having trouble connecting right now. Please reach out via email instead!";
-        }
-    }
-
-    // MODALS
-    function closeModal(id) { document.getElementById(id).classList.remove('open'); }
-    function openScheduler() { document.getElementById('schedulerModal').classList.add('open'); }
-    function handleScheduler(e) {
-        e.preventDefault();
-        alert('Appointment request submitted! I\'ll confirm shortly.');
-        closeModal('schedulerModal');
-    }
-    function handleContact(e) {
-        e.preventDefault();
-        const form = e.target;
-        const name = form[0].value, email = form[1].value, message = form[3].value;
-        const subject = encodeURIComponent(`Portfolio Contact from ${name}`);
-        const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`);
-        window.open(`https://mail.google.com/mail/?view=cm&fs=1&to=dahnreymartc@gmail.com&su=${subject}&body=${body}`, '_blank', 'noopener,noreferrer');
-    }
-
-    // LIGHTBOX
-    let _lbImages = [], _lbIdx = 0;
-
-    // --- Zoom/pan state ---
-    const MIN_ZOOM = 1, MAX_ZOOM = 5;
-    let zScale = 1, zX = 0, zY = 0;
-    let isDragging = false, dragStartX = 0, dragStartY = 0, dragOriginX = 0, dragOriginY = 0;
-    let pinchStartDist = 0, pinchStartScale = 1;
-    let hintTimeout = null;
-
-    function openLightbox(images, idx) {
-        _lbImages = images; _lbIdx = idx;
-        document.getElementById('lightboxImg').src = images[idx];
-        document.getElementById('lightboxCounter').textContent = images.length > 1 ? `${idx+1} / ${images.length}` : '';
-        document.getElementById('lightbox').classList.add('open');
-        document.body.style.overflow = 'hidden';
-        // show/hide nav arrows
-        document.querySelector('.lightbox-prev').style.display = images.length > 1 ? 'flex' : 'none';
-        document.querySelector('.lightbox-next').style.display = images.length > 1 ? 'flex' : 'none';
-        resetZoom();
-        const hint = document.getElementById('lightboxHint');
-        if (hint) {
-            hint.style.opacity = '1';
-            clearTimeout(hintTimeout);
-            hintTimeout = setTimeout(() => { hint.style.opacity = '0'; }, 2500);
-        }
-    }
-    function closeLightbox() {
-        document.getElementById('lightbox').classList.remove('open');
-        document.body.style.overflow = '';
-        resetZoom();
-    }
-    function lightboxNav(dir) {
-        _lbIdx = (_lbIdx + dir + _lbImages.length) % _lbImages.length;
-        const img = document.getElementById('lightboxImg');
-        img.style.opacity = '0';
-        setTimeout(() => { img.src = _lbImages[_lbIdx]; img.style.opacity = '1'; }, 150);
-        document.getElementById('lightboxCounter').textContent = `${_lbIdx+1} / ${_lbImages.length}`;
-        resetZoom();
-    }
-    document.addEventListener('keydown', e => {
-        if (!document.getElementById('lightbox').classList.contains('open')) return;
-        if (e.key === 'Escape') closeLightbox();
-        if (e.key === 'ArrowRight' && zScale <= 1) lightboxNav(1);
-        if (e.key === 'ArrowLeft' && zScale <= 1)  lightboxNav(-1);
-        if (e.key === '+' || e.key === '=') zoomBy(0.5);
-        if (e.key === '-') zoomBy(-0.5);
-        if (e.key === '0') resetZoom();
-    });
-    document.getElementById('lightboxImg').style.transition = 'opacity 0.15s, transform 0.12s ease-out';
-
-    function applyZoomTransform() {
-        const img = document.getElementById('lightboxImg');
-        const wrap = document.getElementById('lightboxZoomWrap');
-        img.style.transform = `translate(${zX}px, ${zY}px) scale(${zScale})`;
-        wrap.classList.toggle('zoomed', zScale > 1);
-        wrap.classList.toggle('can-drag', zScale > 1);
-        document.getElementById('lightboxZoomPct').textContent = Math.round(zScale * 100) + '%';
-    }
-
-    function clampPan() {
-        const wrap = document.getElementById('lightboxZoomWrap');
-        const img = document.getElementById('lightboxImg');
-        const wrapRect = wrap.getBoundingClientRect();
-        const baseW = img.clientWidth, baseH = img.clientHeight;
-        const scaledW = baseW * zScale, scaledH = baseH * zScale;
-        const maxX = Math.max(0, (scaledW - wrapRect.width) / 2);
-        const maxY = Math.max(0, (scaledH - wrapRect.height) / 2);
-        zX = Math.min(maxX, Math.max(-maxX, zX));
-        zY = Math.min(maxY, Math.max(-maxY, zY));
-    }
-
-    function setZoom(newScale, cx, cy) {
-        newScale = Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, newScale));
-        const wrap = document.getElementById('lightboxZoomWrap');
-        const rect = wrap.getBoundingClientRect();
-        if (cx === undefined) { cx = rect.left + rect.width / 2; cy = rect.top + rect.height / 2; }
-        const ratio = newScale / zScale;
-        // keep the point under the cursor stable while zooming
-        const offsetX = cx - (rect.left + rect.width / 2) - zX;
-        const offsetY = cy - (rect.top + rect.height / 2) - zY;
-        zX -= offsetX * (ratio - 1);
-        zY -= offsetY * (ratio - 1);
-        zScale = newScale;
-        if (zScale <= 1) { zX = 0; zY = 0; }
-        clampPan();
-        applyZoomTransform();
-    }
-
-    function zoomBy(delta) { setZoom(zScale + delta); }
-    function resetZoom() {
-        zScale = 1; zX = 0; zY = 0;
-        applyZoomTransform();
-    }
-
-    const lbWrap = document.getElementById('lightboxZoomWrap');
-    const lbImg = document.getElementById('lightboxImg');
-
-    // Wheel to zoom
-    lbWrap.addEventListener('wheel', e => {
-        e.preventDefault();
-        const delta = e.deltaY < 0 ? 0.35 : -0.35;
-        setZoom(zScale + delta, e.clientX, e.clientY);
-    }, { passive: false });
-
-    // Double-click to toggle zoom
-    lbImg.addEventListener('dblclick', e => {
-        if (zScale > 1) resetZoom();
-        else setZoom(2.5, e.clientX, e.clientY);
-    });
-
-    // Drag to pan (mouse)
-    lbWrap.addEventListener('mousedown', e => {
-        if (zScale <= 1) return;
-        isDragging = true;
-        dragStartX = e.clientX; dragStartY = e.clientY;
-        dragOriginX = zX; dragOriginY = zY;
-        lbWrap.classList.add('dragging');
-        e.preventDefault();
-    });
-    window.addEventListener('mousemove', e => {
-        if (!isDragging) return;
-        zX = dragOriginX + (e.clientX - dragStartX);
-        zY = dragOriginY + (e.clientY - dragStartY);
-        clampPan();
-        applyZoomTransform();
-    });
-    window.addEventListener('mouseup', () => {
-        isDragging = false;
-        lbWrap.classList.remove('dragging');
-    });
-
-    // Touch: pinch to zoom + drag to pan
-    function touchDist(t1, t2) {
-        return Math.hypot(t1.clientX - t2.clientX, t1.clientY - t2.clientY);
-    }
-    lbWrap.addEventListener('touchstart', e => {
-        if (e.touches.length === 2) {
-            pinchStartDist = touchDist(e.touches[0], e.touches[1]);
-            pinchStartScale = zScale;
-        } else if (e.touches.length === 1 && zScale > 1) {
-            isDragging = true;
-            dragStartX = e.touches[0].clientX; dragStartY = e.touches[0].clientY;
-            dragOriginX = zX; dragOriginY = zY;
-        }
-    }, { passive: true });
-    lbWrap.addEventListener('touchmove', e => {
-        if (e.touches.length === 2) {
-            e.preventDefault();
-            const dist = touchDist(e.touches[0], e.touches[1]);
-            const midX = (e.touches[0].clientX + e.touches[1].clientX) / 2;
-            const midY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
-            setZoom(pinchStartScale * (dist / pinchStartDist), midX, midY);
-        } else if (e.touches.length === 1 && isDragging) {
-            e.preventDefault();
-            zX = dragOriginX + (e.touches[0].clientX - dragStartX);
-            zY = dragOriginY + (e.touches[0].clientY - dragStartY);
-            clampPan();
-            applyZoomTransform();
-        }
-    }, { passive: false });
-    lbWrap.addEventListener('touchend', e => {
-        if (e.touches.length === 0) isDragging = false;
-    });
-
-    // PROJECT MODAL
-    const projectData = {
-        project1: {
-            title: "First Aid Knowledge Based",
-            description: "Basic first aid knowledge focused on safety, response, and proper handling of common situations.",
-            tech: ["PHP", "HTML", "CSS", "JavaScript", "Tailwind CSS", "WAMPSERVER"],
-            images: ["./images/first_aid/1.png", "./images/first_aid/7.png", "./images/first_aid/8.png", "./images/first_aid/9.png","./images/first_aid/10.png","./images/first_aid/11.png","./images/first_aid/2.png","./images/first_aid/3.png","./images/first_aid/4.png","./images/first_aid/5.png"]
-        },
-        project2: {
-            title: "JETJAIRO Booking System",
-            description: "A simple and efficient booking system designed for fast scheduling and accurate records.",
-            tech: ["PHP", "HTML", "CSS", "JavaScript", "Tailwind CSS", "WAMPSERVER"],
-            images: ["./images/jet_jairo/1.png","./images/jet_jairo/2.png","./images/jet_jairo/3.png","./images/jet_jairo/4.jpg"]
-        },
-        project3: {
-            title: "Pharmacy Inventory",
-            description: "Systematic monitoring of medicines, supplies, and expiration dates for proper stock control.",
-            tech: ["PHP", "HTML", "CSS", "JavaScript", "Tailwind CSS", "WAMPSERVER"],
-            images: ["./images/phar_inventory/1.png","./images/phar_inventory/2.png","./images/phar_inventory/3.png","./images/phar_inventory/4.png"]
-        },
-        project6: {
-            title: "Furniture Inventory",
-            description: "Manage your furniture inventory efficiently, track stock, and organize items for smooth operations.",
-            tech: ["PHP", "HTML", "CSS", "JavaScript", "Tailwind CSS", "WAMPSERVER"],
-            images: ["./images/inventory_warehouse/1.png","./images/inventory_warehouse/2.png","./images/inventory_warehouse/3.png","./images/inventory_warehouse/4.png","./images/inventory_warehouse/5.png","./images/inventory_warehouse/7.png","./images/inventory_warehouse/8.png","./images/inventory_warehouse/9.png","./images/inventory_warehouse/10.png","./images/inventory_warehouse/11.png","./images/inventory_warehouse/12.png"]
-        },
-        project7: {
-            title: "Session Superball",
-            description: "A school website showcasing the beauty of the school environment",
-            tech: ["PHP", "HTML", "CSS", "JavaScript", "Tailwind CSS", "WAMPSERVER"],
-            images: ["./images/session/1.png","./images/session/2.png","./images/session/3.png","./images/session/4.png","./images/session/5.png"]
-        },
-        project8: {
-            title: "Taste Like IT!",
-            description: "A restaurant where you can find an authentic menu",
-            tech: ["PHP", "HTML", "CSS", "JavaScript", "Tailwind CSS", "WAMPSERVER"],
-            images: ["./images/taste/1.png","./images/taste/2.png","./images/taste/3.png","./images/taste/4.png"]
-        },
-        project9: {
-            title: "Ayungon Website",
-            description: "A responsive municipal website developed for Ayungon. The site provides residents and visitors with easy access to local government services, community announcements, tourism information, and public resources. It features a clean interface, organized navigation, and a responsive design to ensure a smooth experience across desktop and mobile devices.",
-            tech: ["Wordpress","PHP", "HTML", "CSS", "JavaScript", "Tailwind CSS", "WAMPSERVER"],
-            images: [
-                "./images/ayungon/1.png",
-                "./images/ayungon/2.png",
-                "./images/ayungon/3.png",
-                "./images/ayungon/4.png",
-                "./images/ayungon/5.png",
-                "./images/ayungon/6.png",
-                "./images/ayungon/7.png",
-                "./images/ayungon/8.png",
-                "./images/ayungon/9.png",
-                "./images/ayungon/10.png",
-                "./images/ayungon/11.png"
-            ]
-        }
-    };
-
-    function openProject(id) {
-        const p = projectData[id];
-        document.getElementById('projectModalContent').innerHTML = `
-            <h2 class="modal-title">${p.title}</h2>
-            <p class="modal-desc">${p.description}</p>
-            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;">
-                ${p.tech.map(t => `<span class="tech-badge">${t}</span>`).join('')}
-            </div>
-            <div class="modal-imgs">
-                ${p.images.map((img, i) => `<img src="${img}" alt="${p.title}" data-idx="${i}" class="modal-img-clickable" title="Click to enlarge" loading="lazy" style="cursor:zoom-in;">`).join('')}
-            </div>
-        `;
-        // Attach click listeners here instead of inline JSON in onclick
-        // (embedding JSON.stringify directly in a double-quoted onclick attribute
-        // breaks the HTML at the first quote inside the array, killing the handler)
-        document.querySelectorAll('#projectModalContent .modal-img-clickable').forEach(imgEl => {
-            imgEl.addEventListener('click', () => {
-                openLightbox(p.images, parseInt(imgEl.dataset.idx, 10));
-            });
-        });
-        document.getElementById('projectModal').classList.add('open');
-    }
-
-    function openViewAll() {
-        document.getElementById('projectModalContent').innerHTML = `
-            <h2 class="modal-title">All Projects</h2>
-            <p class="modal-desc">Here's a complete overview of my portfolio work.</p>
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px;">
-                ${Object.entries(projectData).map(([id, p]) => `
-                    <div onclick="openProject('${id}')" style="background:var(--bg-secondary);border:1px solid var(--border-subtle);border-radius:12px;padding:14px;cursor:pointer;transition:all 0.2s;" onmouseover="this.style.borderColor='var(--accent)'" onmouseout="this.style.borderColor='var(--border-subtle)'">
-                        <div style="font-size:13px;font-weight:700;margin-bottom:6px;">${p.title}</div>
-                        <div style="font-size:12px;color:var(--text-muted);">${p.description}</div>
-                    </div>
-                `).join('')}
-            </div>
-        `;
-        document.getElementById('projectModal').classList.add('open');
-    }
-
-    // SCROLL REVEAL OBSERVER
-    const revealEls = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .stagger');
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
-                observer.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    revealEls.forEach(el => observer.observe(el));
+  /* triggers were created out of page order (the pinned Work pan adds height); recalculate top to bottom */
+  ScrollTrigger.sort();
+  ScrollTrigger.refresh();
+  addEventListener('load', () => { ScrollTrigger.sort(); ScrollTrigger.refresh(); });
+  return true;
+}
+cinema();
 </script>
-
 </body>
-    <script src="mobile-nav.js"></script>
-
 </html>
